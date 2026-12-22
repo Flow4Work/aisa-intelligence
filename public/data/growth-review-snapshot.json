@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-12-22",
+  "ratings": [
+    {
+      "companyId": "aisa",
+      "company": "AIsa",
+      "platform": "G2",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.g2.com/sellers/aisa-2026-09-04",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "companyId": "aisa",
+      "company": "AIsa",
+      "platform": "Trustpilot",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.trustpilot.com/review/aisa.one",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "companyId": "aisa",
+      "company": "AIsa",
+      "platform": "SourceForge",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://sourceforge.net/software/product/AIsa/",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "companyId": "aisa",
+      "company": "AIsa",
+      "platform": "Product Hunt",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.producthunt.com/products/aisa",
+      "collectedAt": "2026-12-22"
+    }
+  ],
+  "reviews": []
+}

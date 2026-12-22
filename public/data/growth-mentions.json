@@ -1,0 +1,666 @@
+{
+  "checkedAt": "2026-12-22",
+  "contentPages": [
+    [
+      "AIsa · The resource layer for AI agents (home)",
+      "AIsa 홈 — AI 에이전트용 리소스 레이어",
+      "https://aisa.one"
+    ],
+    [
+      "Starter, Developer and Enterprise pricing",
+      "요금제 — Starter·Developer·Enterprise",
+      "https://aisa.one/pricing"
+    ],
+    [
+      "Product guide: business data for your agent",
+      "제품 가이드 — 에이전트를 위한 비즈니스 데이터",
+      "https://aisa.one/why-aisa"
+    ],
+    [
+      "Commerce data across eleven marketplaces",
+      "커머스 데이터 — 11개 마켓플레이스",
+      "https://aisa.one/products/commerce"
+    ],
+    [
+      "Social media workflows for AI agents",
+      "소셜 — AI 에이전트용 소셜 미디어 워크플로",
+      "https://aisa.one/products/social"
+    ],
+    [
+      "Enterprise plans for company-wide agents",
+      "엔터프라이즈 — 전사 에이전트 요금제",
+      "https://aisa.one/enterprise"
+    ],
+    [
+      "AIsa vs Buffer: Social Media Tools Compared",
+      "AIsa vs Buffer — 소셜 미디어 도구 비교",
+      "https://aisa.one/compare/aisa-vs-buffer"
+    ],
+    [
+      "Product Marketing Lead, AI agent infrastructure (open role)",
+      "채용 — Product Marketing Lead, AI agent infrastructure",
+      "https://aisa.one/join-us/product-marketing-lead"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "SerpApi",
+      "price": "$25/mo (Starter, 1,000 searches)",
+      "free": [
+        "Search-engine results API (Google, Bing and more); the closest paid substitute for AIsa's SEO/rankings domain.",
+        "구글·빙 등 검색엔진 결과 API. AIsa의 SEO·랭킹 도메인을 대체하는 가장 가까운 유료 서비스."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://serpapi.com/pricing",
+      "note": [
+        "Search-engine results API (Google, Bing and more); the closest paid substitute for AIsa's SEO/rankings domain.",
+        "구글·빙 등 검색엔진 결과 API. AIsa의 SEO·랭킹 도메인을 대체하는 가장 가까운 유료 서비스."
+      ]
+    },
+    {
+      "name": "DataForSEO",
+      "price": "From $0.0006/SERP; $50 minimum top-up",
+      "free": [
+        "Pay-as-you-go SERP, keyword and Labs data APIs aimed at SEO tool builders.",
+        "SEO 툴 빌더용 SERP·키워드·Labs 데이터 API. 종량제."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://dataforseo.com/pricing",
+      "note": [
+        "Pay-as-you-go SERP, keyword and Labs data APIs aimed at SEO tool builders.",
+        "SEO 툴 빌더용 SERP·키워드·Labs 데이터 API. 종량제."
+      ]
+    },
+    {
+      "name": "Bright Data",
+      "price": "Free 5,000 credits/month; pay as you go",
+      "free": [
+        "Web data infrastructure (SERP API, web unlocker, scrapers) sold as one credit balance; also markets itself for AI agents.",
+        "SERP API·웹 언락커·스크래퍼를 하나의 크레딧 잔액으로 파는 웹 데이터 인프라. AI 에이전트 시장도 직접 공략."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://brightdata.com/pricing",
+      "note": [
+        "Web data infrastructure (SERP API, web unlocker, scrapers) sold as one credit balance; also markets itself for AI agents.",
+        "SERP API·웹 언락커·스크래퍼를 하나의 크레딧 잔액으로 파는 웹 데이터 인프라. AI 에이전트 시장도 직접 공략."
+      ]
+    },
+    {
+      "name": "Apify",
+      "price": "Free $5 usage; Starter $19/mo; Scale $199/mo; Business $999/mo",
+      "free": [
+        "Marketplace of ready-to-run scrapers/actors for AI; the largest traffic footprint among these peers.",
+        "AI용 스크래퍼(액터) 마켓플레이스. 비교군 중 트래픽 규모가 가장 큼."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://apify.com/pricing",
+      "note": [
+        "Marketplace of ready-to-run scrapers/actors for AI; the largest traffic footprint among these peers.",
+        "AI용 스크래퍼(액터) 마켓플레이스. 비교군 중 트래픽 규모가 가장 큼."
+      ]
+    },
+    {
+      "name": "Firecrawl",
+      "price": "Free 1,000 credits/mo; Hobby $19/mo; Standard $99/mo",
+      "free": [
+        "Scrape/crawl/search API for AI agents; unusually high Generative-AI referral share (20.5%).",
+        "AI 에이전트용 스크레이프·크롤·검색 API. 생성형 AI 유입 비중이 20.5%로 특히 높음."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://firecrawl.dev/pricing",
+      "note": [
+        "Scrape/crawl/search API for AI agents; unusually high Generative-AI referral share (20.5%).",
+        "AI 에이전트용 스크레이프·크롤·검색 API. 생성형 AI 유입 비중이 20.5%로 특히 높음."
+      ]
+    },
+    {
+      "name": "Exa",
+      "price": "From $4/1k requests; Free $10 credits/month",
+      "free": [
+        "Search API for AI agents over real-time web data, priced per 1k requests.",
+        "실시간 웹 데이터를 AI 에이전트에 제공하는 검색 API. 1천 요청당 과금."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://exa.ai/pricing",
+      "note": [
+        "Search API for AI agents over real-time web data, priced per 1k requests.",
+        "실시간 웹 데이터를 AI 에이전트에 제공하는 검색 API. 1천 요청당 과금."
+      ]
+    },
+    {
+      "name": "Tavily",
+      "price": "Free 1,000 credits/mo; $0.008 per credit",
+      "free": [
+        "Search API built for LLM agents; free 1,000 credits a month.",
+        "LLM 에이전트용 검색 API. 월 1,000 크레딧 무료."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://tavily.com/pricing",
+      "note": [
+        "Search API built for LLM agents; free 1,000 credits a month.",
+        "LLM 에이전트용 검색 API. 월 1,000 크레딧 무료."
+      ]
+    },
+    {
+      "name": "Composio",
+      "price": "Free 10,000 tool calls/mo; Standard $18/seat/mo",
+      "free": [
+        "Tool-calling and MCP integration gateway for agents; Vaneform lists it as a same-niche peer of AIsa.",
+        "에이전트용 툴 호출·MCP 연동 게이트웨이. Vaneform이 AIsa와 같은 니치로 분류."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://composio.dev/pricing",
+      "note": [
+        "Tool-calling and MCP integration gateway for agents; Vaneform lists it as a same-niche peer of AIsa.",
+        "에이전트용 툴 호출·MCP 연동 게이트웨이. Vaneform이 AIsa와 같은 니치로 분류."
+      ]
+    },
+    {
+      "name": "Parallel",
+      "price": "From $1 per 1k requests",
+      "free": [
+        "Web research and search APIs for AI agents, pay as you go from $1 per 1k requests.",
+        "AI 에이전트용 웹 리서치·검색 API. 1천 요청당 1달러부터."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://parallel.ai/pricing",
+      "note": [
+        "Web research and search APIs for AI agents, pay as you go from $1 per 1k requests.",
+        "AI 에이전트용 웹 리서치·검색 API. 1천 요청당 1달러부터."
+      ]
+    },
+    {
+      "name": "Crustdata",
+      "price": "—",
+      "free": [
+        "Real-time B2B company and people data API for AI agents; closest overlap with AIsa's GTM (companies/people) domain.",
+        "AI 에이전트용 실시간 B2B 기업·인물 데이터 API. AIsa의 GTM(기업·인물) 도메인과 가장 겹침."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://crustdata.com/pricing",
+      "note": [
+        "Real-time B2B company and people data API for AI agents; closest overlap with AIsa's GTM (companies/people) domain.",
+        "AI 에이전트용 실시간 B2B 기업·인물 데이터 API. AIsa의 GTM(기업·인물) 도메인과 가장 겹침."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "AIsa-team/agent-skills",
+        "AIsa-team/agent-skills"
+      ],
+      "url": "https://github.com/AIsa-team/agent-skills",
+      "note": [
+        "Official AIsa GitHub repo of agent skills: 32 stars, 10 forks and 90 open issues as of 2026-12-22; most other repos in the org have 0 stars.",
+        "AIsa 공식 GitHub 스킬 저장소. 2026-12-22 기준 스타 32개, 포크 10개, 열린 이슈 90개이며 조직의 다른 저장소는 대부분 스타 0개다."
+      ]
+    },
+    {
+      "title": [
+        "Cointelegraph on X: Tether is backing AIsa, a payments network that lets AI agents pay for their own data, APIs and compute",
+        "Cointelegraph on X: Tether is backing AIsa, a payments network that lets AI agents pay for their own data, APIs and compute"
+      ],
+      "url": "https://x.com/Cointelegraph/status/2111842308249289117",
+      "note": [
+        "News account post citing AIsa claims of 250K agents and 100M+ transactions; the largest public reaction found.",
+        "AIsa가 주장하는 25만 에이전트·1억 건 이상 거래를 인용한 뉴스 계정 게시물로, 확인된 가장 큰 규모의 공개 반응이다."
+      ]
+    },
+    {
+      "title": [
+        "V2EX reply by member kaneliu10 questioning AIsa traction and API counts",
+        "V2EX reply by member kaneliu10 questioning AIsa traction and API counts"
+      ],
+      "url": "https://www.v2ex.com/member/kaneliu10",
+      "note": [
+        "Critical Chinese-language analysis arguing AIsa's 250k-agent / 6,390-API claims are inflated versus its public footprint; URL is the member profile page, the reply date is the collection date.",
+        "AIsa의 25만 에이전트·6,390개 API 주장이 공개 활동 규모에 비해 부풀려졌다고 주장하는 중국어 비판 글. URL은 회원 프로필이고 게시일은 수집일 기준이다."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/company/aisaonehq",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "X (Twitter)",
+      "url": "https://x.com/AIsaOneHQ",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/AIsa-team",
+      "kind": [
+        "Official organization",
+        "공식 GitHub 조직"
+      ]
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@AIsaDev",
+      "kind": [
+        "Official channel",
+        "공식 채널"
+      ]
+    },
+    {
+      "name": "Discord",
+      "url": "https://discord.gg/7rDnYnXra8",
+      "kind": [
+        "Community",
+        "커뮤니티"
+      ]
+    },
+    {
+      "name": "G2",
+      "url": "https://www.g2.com/sellers/aisa-2026-09-04",
+      "kind": [
+        "Review profile (0 reviews listed as of 2026-12-22)",
+        "리뷰 프로필 (2026-12-22 기준 리뷰 0개)"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "Put a copy-paste MCP quickstart above the fold",
+        "첫 화면에 복붙용 MCP 퀵스타트 넣기"
+      ],
+      "body": [
+        "The homepage opens with a sample entity lookup and long proof blocks, while the fastest setup path, adding the MCP server with one prompt, lives inside the docs and llms.txt. Generative AI visits are only about 1.3% of traffic (Vaneform estimate, Nov 2026).",
+        "홈페이지는 샘플 엔티티 조회와 긴 신뢰 문구로 시작하고, 가장 빠른 설치 경로인 MCP 서버 추가는 문서와 llms.txt 안에만 있다. 생성형 AI 유입은 전체의 약 1.3%에 그친다."
+      ],
+      "hypothesis": [
+        "If the one-prompt MCP setup is visible on the homepage, more visitors will connect an agent and reach a first successful call.",
+        "첫 화면에 원프롬프트 MCP 설치가 보이면 더 많은 방문자가 에이전트를 연결하고 첫 성공 호출까지 도달할 것이다."
+      ],
+      "test": [
+        "A/B test the hero block for 4 weeks: current hero vs. a copy-paste MCP quickstart. A 50/50 split of new visitors, at least 2,500 sessions per arm before reading the result.",
+        "히어로 영역을 4주간 A/B 테스트한다. 현재 히어로와 복붙용 MCP 퀵스타트를 신규 방문자 50대 50으로 나누고, 결과 판단 전 각 군 2,500세션 이상을 모은다."
+      ],
+      "kpi": [
+        "MCP connections per 1,000 sessions and first successful call rate within 7 days",
+        "1,000세션당 MCP 연결 수와 7일 내 첫 성공 호출률"
+      ],
+      "guardrail": [
+        "Bounce rate and demo-page engagement do not get worse",
+        "이탈률과 데모 페이지 참여도가 나빠지지 않아야 한다"
+      ],
+      "evidence": {
+        "audit": [
+          "homepage-hero-setup",
+          "docs-first-call"
+        ],
+        "reviewTopics": [
+          "setup",
+          "documentation"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Route pricing visitors by workload",
+        "요금 페이지를 워크로드별로 안내하기"
+      ],
+      "body": [
+        "The pricing page stacks four billing paths (Starter free balance, Developer pay-as-you-go, Enterprise contract, x402 pay-per-call) with per-product median prices and a long compare table, so a developer may not know the first plan to pick.",
+        "요금 페이지에는 스타터 무료 잔액, 개발자 종량제, 엔터프라이즈 계약, x402 호출당 결제라는 네 갈래와 제품별 중위 가격, 긴 비교표가 한 화면에 있어 처음 고를 요금제가 헷갈린다."
+      ],
+      "hypothesis": [
+        "If pricing asks for a workload (catalog, commerce, social, ads) and shows an example monthly cost, more pricing visitors will create a key.",
+        "요금 페이지에서 워크로드(카탈로그, 커머스, 소셜, 광고)를 먼저 묻고 월 예상 비용을 보여 주면 키 발급이 늘어날 것이다."
+      ],
+      "test": [
+        "A/B test /pricing for 4 weeks: current table vs. a workload selector with an example monthly cost. 50/50 split, at least 2,000 sessions per arm.",
+        "/pricing을 4주간 A/B 테스트한다. 현재 표와 워크로드 선택기 및 월 예상 비용을 50대 50으로 비교하고 각 군 2,000세션 이상을 모은다."
+      ],
+      "kpi": [
+        "Key creation rate from the pricing page",
+        "요금 페이지에서의 키 발급 전환율"
+      ],
+      "guardrail": [
+        "Contact-sales clicks do not decrease",
+        "문의하기 클릭이 줄지 않아야 한다"
+      ],
+      "evidence": {
+        "audit": [
+          "pricing-plan-confusion",
+          "pricing-compare-table"
+        ],
+        "reviewTopics": [
+          "pricing"
+        ],
+        "pages": [
+          1
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Ship three use-case pages with runnable demos",
+        "실행 데모가 있는 유스케이스 페이지 세 개 출시"
+      ],
+      "body": [
+        "The posting asks for a reusable library of examples that explains how each major capability solves a customer problem, and the blog today carries mostly comparison and news articles rather than use-case entry pages.",
+        "공고는 주요 기능이 고객 문제를 어떻게 푸는지 보여 주는 재사용 예제 모음을 요구하지만, 현재 블로그는 비교 기사와 소식이 중심이고 유스케이스 진입 페이지는 적다."
+      ],
+      "hypothesis": [
+        "Use-case pages that open with a working demo will convert more qualified signups than generic product pages.",
+        "작동하는 데모로 시작하는 유스케이스 페이지가 일반 제품 페이지보다 유효 가입을 더 많이 만들 것이다."
+      ],
+      "test": [
+        "Publish three use-case pages and compare their qualified signup rate with product pages over 6 weeks on the same traffic mix.",
+        "유스케이스 페이지 세 개를 발행하고 같은 트래픽 조건에서 6주간 제품 페이지와 유효 가입률을 비교한다."
+      ],
+      "kpi": [
+        "Qualified signup rate on use-case pages vs. product pages",
+        "유스케이스 페이지와 제품 페이지의 유효 가입률 차이"
+      ],
+      "guardrail": [
+        "Page load time and docs exit rate stay flat",
+        "페이지 로딩 시간과 문서 이탈률이 나빠지지 않아야 한다"
+      ],
+      "evidence": {
+        "audit": [
+          "use-case-pages",
+          "example-library"
+        ],
+        "reviewTopics": [
+          "documentation",
+          "use cases"
+        ],
+        "pages": [
+          2,
+          3
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Add a setup checklist for new API keys",
+        "신규 API 키에 설치 체크리스트 추가"
+      ],
+      "body": [
+        "The posting names shortening the time from signup to a user's first successful API or tool call as a core measure. With 6,000+ APIs behind one key and five products, a new account can stall before its first paid call.",
+        "공고는 가입에서 첫 성공 API 또는 도구 호출까지의 시간을 줄이는 것을 핵심 지표로 든다. 한 키 뒤에 6,000개가 넘는 API와 다섯 제품이 있어 새 계정이 첫 유료 호출 전에 멈출 수 있다."
+      ],
+      "hypothesis": [
+        "A three-step checklist from key creation to first call will raise the share of new accounts that reach a successful call within seven days.",
+        "키 발급에서 첫 호출까지 이어지는 3단계 체크리스트가 7일 내 첫 성공 호출 계정 비율을 높일 것이다."
+      ],
+      "test": [
+        "A 4-week 50/50 split of new signups: default dashboard vs. dashboard with the checklist. At least 300 new accounts per arm.",
+        "신규 가입자를 4주간 50대 50으로 나눠 기본 대시보드와 체크리스트 대시보드를 비교한다. 각 군 300계정 이상을 모은다."
+      ],
+      "kpi": [
+        "First successful API or tool call within 7 days per arm",
+        "군별 7일 내 첫 성공 API 또는 도구 호출 비율"
+      ],
+      "guardrail": [
+        "First top-up completion and support email volume do not get worse",
+        "첫 충전 완료율과 지원 메일량이 나빠지지 않아야 한다"
+      ],
+      "evidence": {
+        "audit": [
+          "activation-onboarding",
+          "first-call"
+        ],
+        "reviewTopics": [
+          "onboarding"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": 3,
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Publish comparison pages for agent data APIs",
+        "에이전트 데이터 API 비교 페이지 발행"
+      ],
+      "body": [
+        "Search is about 22.6% of visits and brand terms such as aisa and aisa key carry an estimated 25.5K and 500 monthly searches (Vaneform, Nov 2026). The site already runs a compare section, so high-intent comparison demand has a place to land.",
+        "검색 유입이 방문의 약 22.6%이고 aisa, aisa key 같은 브랜드 검색이 월 2.55만 건, 500건으로 추정된다. 사이트에 이미 비교 섹션이 있어 의도 높은 비교 수요를 받을 자리가 있다."
+      ],
+      "hypothesis": [
+        "Three comparison pages against common scraping and MCP alternatives will capture high-intent search demand and lift qualified signups.",
+        "스크래핑 도구와 MCP 대안을 다루는 비교 페이지 세 개가 의도 높은 검색 수요를 잡아 유효 가입을 늘릴 것이다."
+      ],
+      "test": [
+        "Publish three comparison pages and compare organic qualified signups for 8 weeks against the previous 8-week baseline for the same query group.",
+        "비교 페이지 세 개를 발행하고 같은 검색어군의 직전 8주 유효 가입과 이후 8주를 비교한다."
+      ],
+      "kpi": [
+        "Qualified signups from comparison pages",
+        "비교 페이지에서 발생한 유효 가입 수"
+      ],
+      "guardrail": [
+        "Docs and product page organic clicks do not fall",
+        "문서와 제품 페이지의 자연 검색 클릭이 줄지 않아야 한다"
+      ],
+      "evidence": {
+        "audit": [
+          "compare-pages"
+        ],
+        "reviewTopics": [
+          "alternatives"
+        ],
+        "pages": [
+          4
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P2",
+      "title": [
+        "Seed demos with ten technical creators",
+        "테크 크리에이터 열 명에게 데모 시딩"
+      ],
+      "body": [
+        "Academy lists 104 tutorials by 98 creators in 11 languages and social is about 23.2% of visits, so creator-made walkthroughs already reach this audience. The role is expected to work with technical creators and open-source communities.",
+        "아카데미에는 98명 크리에이터의 11개 언어 튜토리얼 104편이 있고 소셜 유입은 방문의 약 23.2%다. 이 역할은 기술 크리에이터와 오픈소스 커뮤니티와 협업하도록 되어 있다."
+      ],
+      "hypothesis": [
+        "Briefed creator demos will drive more qualified signups per post than brand-owned posts.",
+        "브리프를 받은 크리에이터 데모가 브랜드 자체 게시물보다 게시물당 유효 가입을 더 많이 만들 것이다."
+      ],
+      "test": [
+        "6-week test: ten creator briefs with tracking codes against ten brand posts, compared on qualified signups per post.",
+        "6주간 크리에이터 브리프 열 건에 추적 코드를 붙여 브랜드 게시물 열 건과 게시물당 유효 가입으로 비교한다."
+      ],
+      "kpi": [
+        "Qualified signups per creator post and cost per signup",
+        "크리에이터 게시물당 유효 가입 수와 가입당 비용"
+      ],
+      "guardrail": [
+        "Cost per qualified signup stays below the paid search test baseline",
+        "유효 가입당 비용이 검색 광고 테스트 기준보다 낮아야 한다"
+      ],
+      "evidence": {
+        "audit": [
+          "creator-programs"
+        ],
+        "reviewTopics": [
+          "community",
+          "tutorials"
+        ],
+        "pages": [
+          5
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "brand",
+      "name": [
+        "Brand",
+        "브랜드"
+      ],
+      "color": "#50627e",
+      "match": "\\baisa\\b|aisa\\.one"
+    },
+    {
+      "id": "agent-data-api",
+      "name": [
+        "Agent data APIs",
+        "에이전트 데이터 API"
+      ],
+      "color": "#7a5ea8",
+      "match": "(agent|ai) (data|resource) api|resource layer|pay per call per result|data for (ai )?agents"
+    },
+    {
+      "id": "mcp-setup",
+      "name": [
+        "MCP and connectors",
+        "MCP·커넥터"
+      ],
+      "color": "#c26a3d",
+      "match": "\\bmcp\\b|model context protocol|claude connector|chatgpt plugin|add to claude"
+    },
+    {
+      "id": "pricing-billing",
+      "name": [
+        "Pricing and billing",
+        "요금·결제"
+      ],
+      "color": "#b58b1f",
+      "match": "pricing|per call|top ?up|pay per result|x402|free balance"
+    },
+    {
+      "id": "commerce-social",
+      "name": [
+        "Commerce and social data",
+        "커머스·소셜 데이터"
+      ],
+      "color": "#2f7f8f",
+      "match": "amazon|tiktok|1688|temu|walmart|ebay|instagram|linkedin|social media api|reddit api"
+    },
+    {
+      "id": "launch-community",
+      "name": [
+        "Launches and communities",
+        "런칭·커뮤니티"
+      ],
+      "color": "#8a4f63",
+      "match": "product hunt|hacker news|show hn|launch|discord|developer community"
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other",
+        "기타"
+      ],
+      "color": "#6b7280",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "brand",
+    "agent-data-api",
+    "mcp-setup",
+    "pricing-billing",
+    "commerce-social",
+    "launch-community",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Pricing & billing",
+      "가격·결제"
+    ],
+    "support": [
+      "Support",
+      "고객 지원"
+    ],
+    "reliability": [
+      "Reliability",
+      "안정성"
+    ],
+    "onboarding": [
+      "Onboarding",
+      "온보딩"
+    ],
+    "value": [
+      "Value",
+      "가치"
+    ],
+    "trust": [
+      "Trust",
+      "신뢰"
+    ],
+    "eligibility": [
+      "Eligibility",
+      "자격"
+    ],
+    "other": [
+      "Other",
+      "기타"
+    ]
+  }
+}

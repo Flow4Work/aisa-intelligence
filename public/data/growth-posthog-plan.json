@@ -1,0 +1,79 @@
+{
+  "status": "Proposed measurement design; no internal analytics access",
+  "source": "https://aisa.one/join-us/product-marketing-lead",
+  "identity": "Anonymous distinct_id before signup; identify after verified signup; do not send email, payment data or raw search text. Deduplicate backend events by event_id; respect consent.",
+  "events": [
+    [
+      "landing_view",
+      "First visible product or use-case landing page per session",
+      "client",
+      "locale,utm_source,referrer"
+    ],
+    [
+      "docs_page_view",
+      "A docs guide or API reference page becomes visible",
+      "client",
+      "page_path,locale"
+    ],
+    [
+      "demo_run",
+      "A visitor runs a demo or example from the site",
+      "client",
+      "demo_id,source"
+    ],
+    [
+      "signup_started",
+      "A visitor opens the sign-up or connect-agent flow",
+      "client",
+      "entry_point,variant"
+    ],
+    [
+      "key_created",
+      "A new API key is issued to a user",
+      "server",
+      "plan,method"
+    ],
+    [
+      "mcp_connected",
+      "A user completes the MCP OAuth connection",
+      "server",
+      "client_name,module"
+    ],
+    [
+      "first_api_call_succeeded",
+      "First successful paid API or tool call by a new account",
+      "server",
+      "product,endpoint"
+    ],
+    [
+      "topup_started",
+      "A user opens the top-up flow",
+      "client",
+      "plan,amount"
+    ],
+    [
+      "topup_completed",
+      "A top-up payment is confirmed",
+      "server",
+      "plan,amount,bonus"
+    ],
+    [
+      "paid_conversion",
+      "A new account completes its first paid top-up",
+      "server",
+      "source,campaign"
+    ],
+    [
+      "experiment_exposed",
+      "A visitor is assigned to a messaging or onboarding variant",
+      "client",
+      "experiment_id,variant"
+    ],
+    [
+      "feedback_submitted",
+      "A user sends product feedback from the app or by email",
+      "client",
+      "topic,plan"
+    ]
+  ]
+}

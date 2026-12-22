@@ -1,0 +1,920 @@
+{
+  "reviews": [],
+  "ratings": [
+    {
+      "companyId": "aisa",
+      "company": "AIsa",
+      "platform": "G2",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.g2.com/sellers/aisa-2026-09-04",
+      "collectedAt": "2026-12-22",
+      "notes": "G2 seller profile (category: AI Gateways) shows \"0 reviews\" and \"There are not enough reviews for AIsa for G2 to provide buying insight\". Direct fetch returned 403; page content read from the search index."
+    },
+    {
+      "companyId": "aisa",
+      "company": "AIsa",
+      "platform": "Trustpilot",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.trustpilot.com/review/aisa.one",
+      "collectedAt": "2026-12-22",
+      "notes": "No Trustpilot business profile exists for aisa.one (page returns HTTP 404)."
+    },
+    {
+      "companyId": "aisa",
+      "company": "AIsa",
+      "platform": "SourceForge",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://sourceforge.net/software/product/AIsa/",
+      "collectedAt": "2026-12-22",
+      "notes": "SourceForge listing shows \"Overall 0.0 / 5\" and \"This software hasn't been reviewed yet\". Page itself blocked by Cloudflare (403), data read from search index."
+    },
+    {
+      "companyId": "aisa",
+      "company": "AIsa",
+      "platform": "Product Hunt",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.producthunt.com/products/aisa",
+      "collectedAt": "2026-12-22",
+      "notes": "Product Hunt product page exists (launch listed as 18 May 2026 by third-party directory inite.ai); page is behind Cloudflare (403) so no rating could be read."
+    }
+  ],
+  "feedback": [],
+  "checkedAt": "2026-12-22",
+  "officialSources": [
+    {
+      "url": "https://aisa.one/pricing",
+      "type": "official website"
+    },
+    {
+      "url": "https://aisa.one/join-us/product-marketing-lead",
+      "type": "job description"
+    }
+  ],
+  "competitorReviews": [
+    {
+      "id": "tp-6b28d54182",
+      "companyId": "openrouter",
+      "company": "OpenRouter",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-21",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "My account was banned without any…",
+      "titleI18n": [
+        "My account was banned without any…",
+        "아무런 설명도 없이 계정이 정지됐습니다"
+      ],
+      "summary": [
+        "Account was banned with no explanation or warning, and support sent only automated replies for two weeks.",
+        "아무런 설명이나 경고 없이 계정이 정지됐고, 2주 동안 자동 응답만 돌아왔다고 주장한다."
+      ],
+      "text": "Account was banned with no explanation or warning, and support sent only automated replies for two weeks.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b28d5418291d715f0e27b0f",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b28d5418291d715f0e27b0f",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6b255d5eb5",
+      "companyId": "openrouter",
+      "company": "OpenRouter",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "They just banned my account without…",
+      "titleI18n": [
+        "They just banned my account without…",
+        "이유도 없이 계정을 정지시키고…"
+      ],
+      "summary": [
+        "Account was banned without a stated reason and the request to refund the remaining balance went unanswered.",
+        "이유를 밝히지 않고 계정을 정지시킨 뒤 잔액 환불 요청에도 응답이 없었다고 주장한다."
+      ],
+      "text": "Account was banned without a stated reason and the request to refund the remaining balance went unanswered.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b255d5eb548107ca5a506b3",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b255d5eb548107ca5a506b3",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6b21562395",
+      "companyId": "openrouter",
+      "company": "OpenRouter",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Account suspended, money lost, customer support nonexistent",
+      "titleI18n": [
+        "Account suspended, money lost, customer support nonexistent",
+        "계정 정지, 돈 손실, 고객지원은 사실상 없음"
+      ],
+      "summary": [
+        "Roughly $15 of abnormal API charges led to suspension over an alleged Gemini policy violation; after a compromised VPS was secured, the poster says support did not help recover the balance.",
+        "약 15달러의 비정상 API 과금으로 계정이 정지됐고, VPS가 뚫린 상황을 설명했지만 지원이 잔액 회수에 도움이 되지 않았다고 주장한다."
+      ],
+      "text": "Roughly $15 of abnormal API charges led to suspension over an alleged Gemini policy violation; after a compromised VPS was secured, the poster says support did not help recover the balance.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b21562395417ebfe1e0082c",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b21562395417ebfe1e0082c",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6b0aef95e9",
+      "companyId": "openrouter",
+      "company": "OpenRouter",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "worst payment setup",
+      "titleI18n": [
+        "worst payment setup",
+        "최악의 결제 환경"
+      ],
+      "summary": [
+        "Payment would not go through with either a one-time debit/credit card or crypto.",
+        "일회성 카드 결제도, 크립토 결제도 되지 않았다고 불평한다."
+      ],
+      "text": "Payment would not go through with either a one-time debit/credit card or crypto.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b0aef95e94090f30babfecc",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b0aef95e94090f30babfecc",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6b00a6bc41",
+      "companyId": "openrouter",
+      "company": "OpenRouter",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-20",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Asked them to get my email changed as…",
+      "titleI18n": [
+        "Asked them to get my email changed as…",
+        "계정 이메일 변경을 요청했더니…"
+      ],
+      "summary": [
+        "Support agreed to change the account email, went silent for 35 days, then said the change was no longer possible.",
+        "계정 이메일 변경을 요청했더니 35일간 답이 없다가 이제는 불가능하다고 했다고 주장한다."
+      ],
+      "text": "Support agreed to change the account email, went silent for 35 days, then said the change was no longer possible.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b00a6bc41f1236836e91bd3",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b00a6bc41f1236836e91bd3",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6b2268d3da",
+      "companyId": "apify",
+      "company": "Apify",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-16",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Developers pay for Apify's fraud problem",
+      "titleI18n": [
+        "Developers pay for Apify's fraud problem",
+        "개발자가 아피파이의 사기 문제를 대신 냅니다"
+      ],
+      "summary": [
+        "An Actor seller says fraudulent unpaid jobs were clawed back from their payout, leaving developers to carry the cost.",
+        "액터 판매자가 사기성 미결제 사용분이 정산에서 차감돼 개발자가 비용을 떠안았다고 주장한다."
+      ],
+      "text": "An Actor seller says fraudulent unpaid jobs were clawed back from their payout, leaving developers to carry the cost.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b2268d3da345b72e2dea0c4",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2268d3da345b72e2dea0c4",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6b170979b6",
+      "companyId": "apify",
+      "company": "Apify",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-07",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Horrible service",
+      "titleI18n": [
+        "Horrible service",
+        "형편없는 서비스"
+      ],
+      "summary": [
+        "Says the plan was cancelled but charges kept being attempted many times a day and support never answered.",
+        "플랜을 해지했는데도 하루에도 여러 번 결제가 재시도되고 고객지원이 응답하지 않는다고 주장한다."
+      ],
+      "text": "Says the plan was cancelled but charges kept being attempted many times a day and support never answered.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b170979b6d6fd60ede822c2",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b170979b6d6fd60ede822c2",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6b07364f2b",
+      "companyId": "apify",
+      "company": "Apify",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Great unless you need customer support",
+      "titleI18n": [
+        "Great unless you need customer support",
+        "고객지원만 필요 없다면 훌륭합니다"
+      ],
+      "summary": [
+        "A $200 Starter spend cap needs a manual support increase, and a human reply took eight days.",
+        "스타터 플랜의 200달러 사용 한도를 올리려면 지원팀을 거쳐야 하는데 사람의 답변까지 8일이 걸렸다고 한다."
+      ],
+      "text": "A $200 Starter spend cap needs a manual support increase, and a human reply took eight days.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b07364f2bdab9fa0d1e78d9",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b07364f2bdab9fa0d1e78d9",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6af91d2b1a",
+      "companyId": "apify",
+      "company": "Apify",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "★☆☆☆☆ I paid for Apify. A week later, my billing data was exposed.",
+      "titleI18n": [
+        "★☆☆☆☆ I paid for Apify. A week later, my billing data was exposed.",
+        "유료 결제 일주일 만에 결제 정보가 유출됐습니다"
+      ],
+      "summary": [
+        "Poster says the company emailed that an unauthorized party accessed account data including billing address, billing history and partial card details.",
+        "결제 일주일 만에 결제 주소·결제 이력·카드 일부 정보가 무단 접근됐다는 안내를 받았다고 주장한다."
+      ],
+      "text": "Poster says the company emailed that an unauthorized party accessed account data including billing address, billing history and partial card details.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6af91d2b1a20155ab069f6dd",
+      "listingUrl": "https://www.trustpilot.com/reviews/6af91d2b1a20155ab069f6dd",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6aeb0f953e",
+      "companyId": "apify",
+      "company": "Apify",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-04",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Not a recommendation",
+      "titleI18n": [
+        "Not a recommendation",
+        "추천하지 않습니다"
+      ],
+      "summary": [
+        "Plan limits are not stated up front and each one pushes users to the next, more expensive plan.",
+        "플랜 한도를 미리 알려주지 않고 금방 다음 플랜으로 올리게 만든다고 불평한다."
+      ],
+      "text": "Plan limits are not stated up front and each one pushes users to the next, more expensive plan.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6aeb0f953e89c4e6db908dc2",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aeb0f953e89c4e6db908dc2",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6b2592394e",
+      "companyId": "apollo",
+      "company": "Apollo.io",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-12-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Tested extensively with upsetting results",
+      "titleI18n": [
+        "Tested extensively with upsetting results",
+        "광범위하게 테스트해본 결과는 실망스러웠습니다"
+      ],
+      "summary": [
+        "Extensive enrichment test batches found Apollo data unreliable on both its own database and its waterfall lookups.",
+        "인리치먼트 배치를 대량으로 테스트해보니 자체 DB든 워터폴 조회든 아폴로 데이터가 신뢰하기 어렵다고 주장한다."
+      ],
+      "text": "Extensive enrichment test batches found Apollo data unreliable on both its own database and its waterfall lookups.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b2592394eeb2a2ea3dee605",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2592394eeb2a2ea3dee605",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6b25480726",
+      "companyId": "apollo",
+      "company": "Apollo.io",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I've been trying to contact support for…",
+      "titleI18n": [
+        "I've been trying to contact support for…",
+        "3주째 고객지원에 연락하고 있습니다…"
+      ],
+      "summary": [
+        "The API stayed blocked for three weeks across three tickets with no useful reply; poster asks for a refund.",
+        "API가 3주째 막혀 있고 티켓 세 개를 열었는데도 해결이 안 돼 환불을 요구한다고 한다."
+      ],
+      "text": "The API stayed blocked for three weeks across three tickets with no useful reply; poster asks for a refund.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b254807260051c7129d41dc",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b254807260051c7129d41dc",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6b24572d3c",
+      "companyId": "apollo",
+      "company": "Apollo.io",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-12-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Data is bad",
+      "titleI18n": [
+        "Data is bad",
+        "데이터가 엉망입니다"
+      ],
+      "summary": [
+        "Short complaint that the data quality is consistently bad.",
+        "데이터 품질이 늘 엉망이라는 짧은 불평이다."
+      ],
+      "text": "Short complaint that the data quality is consistently bad.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b24572d3ce0a639d6793b50",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b24572d3ce0a639d6793b50",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6b23815947",
+      "companyId": "apollo",
+      "company": "Apollo.io",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-12-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The UX and UI",
+      "titleI18n": [
+        "The UX and UI",
+        "UX와 UI"
+      ],
+      "summary": [
+        "A UK-only filter returned about 100 people in \"Greater Hartford\", Connecticut, and the poster is fighting to get the wasted credits back.",
+        "영국만 필터링했는데 미국 코네티컷 인물이 100명가량 섞여 나와, 낭비한 크레딧을 돌려받으려고 티켓을 넣었다고 한다."
+      ],
+      "text": "A UK-only filter returned about 100 people in \"Greater Hartford\", Connecticut, and the poster is fighting to get the wasted credits back.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b23815947a2f7294759ccfb",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b23815947a2f7294759ccfb",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6b1b9f2ff8",
+      "companyId": "apollo",
+      "company": "Apollo.io",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-11",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "very expensive packages and provide…",
+      "titleI18n": [
+        "very expensive packages and provide…",
+        "비싼 요금제인데 이메일은 죽은 주소가 잔뜩"
+      ],
+      "summary": [
+        "Says third-party verification showed about 40% of Apollo emails are undeliverable, given the price paid.",
+        "비싼 요금제를 썼는데 외부 검증 도구로 확인해보니 이메일 40%가 수신 불가였다고 주장한다."
+      ],
+      "text": "Says third-party verification showed about 40% of Apollo emails are undeliverable, given the price paid.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b1b9f2ff8c5712a5d94e81b",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1b9f2ff8c5712a5d94e81b",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6aec87c01d",
+      "companyId": "peopledatalabs",
+      "company": "People Data Labs",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-05",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "worst customer support & wrong invoicing",
+      "titleI18n": [
+        "worst customer support & wrong invoicing",
+        "최악의 고객지원과 잘못된 청구서"
+      ],
+      "summary": [
+        "Title complaint about poor support and incorrect invoicing.",
+        "고객지원이 최악이고 청구서도 잘못 나왔다고 주장한다."
+      ],
+      "text": "Title complaint about poor support and incorrect invoicing.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6aec87c01dbdf7e3506e014e",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aec87c01dbdf7e3506e014e",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-663b4af552",
+      "companyId": "peopledatalabs",
+      "company": "People Data Labs",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2024-05-08",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "This company steals and sells your personal data…",
+      "titleI18n": [
+        "This company steals and sells your personal data…",
+        "이 회사는 개인정보를 훔쳐서 팝니다…"
+      ],
+      "summary": [
+        "Poster accuses the company of collecting and selling personal data that then leaked online.",
+        "개인정보를 수집해 판매하고 그 데이터가 유출됐다고 비난한다."
+      ],
+      "text": "Poster accuses the company of collecting and selling personal data that then leaked online.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/663b4af55251ba53daff3f6d",
+      "listingUrl": "https://www.trustpilot.com/reviews/663b4af55251ba53daff3f6d",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-65c5482a43",
+      "companyId": "peopledatalabs",
+      "company": "People Data Labs",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2024-02-08",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "This is a scam",
+      "titleI18n": [
+        "This is a scam",
+        "사기입니다"
+      ],
+      "summary": [
+        "Says the company sends generic emails about opt-outs and provides no real support; reported to Spain's data protection authority.",
+        "옵트아웃 관련 형식적 이메일만 보내고 제대로 된 지원이 없다며 스페인 개인정보보호기관에 신고했다고 주장한다."
+      ],
+      "text": "Says the company sends generic emails about opt-outs and provides no real support; reported to Spain's data protection authority.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/65c5482a435fa361d573aaa1",
+      "listingUrl": "https://www.trustpilot.com/reviews/65c5482a435fa361d573aaa1",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6b1f75320c",
+      "companyId": "dataforseo",
+      "company": "DataForSEO",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I use DataForSEO for client rank…",
+      "titleI18n": [
+        "I use DataForSEO for client rank…",
+        "고객 순위 추적에 DataForSEO를 씁니다"
+      ],
+      "summary": [
+        "Requests the top 100 Google results but repeatedly gets only 20-30 back while being charged as for a full scan.",
+        "구글 상위 100개 결과를 요청했는데 20~30개만 돌아오고 요금은 전체 스캔처럼 과금된다고 불평한다."
+      ],
+      "text": "Requests the top 100 Google results but repeatedly gets only 20-30 back while being charged as for a full scan.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b1f75320c6da7f91eaed38f",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1f75320c6da7f91eaed38f",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6aa7db044f",
+      "companyId": "dataforseo",
+      "company": "DataForSEO",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I paid $50",
+      "titleI18n": [
+        "I paid $50",
+        "50달러를 결제했습니다"
+      ],
+      "summary": [
+        "A $50 payment was still not credited and support asked for a three-day wait.",
+        "50달러를 결제했는데 계좌에 입금되지 않았고 지원팀은 3일을 기다리라고 했다고 한다."
+      ],
+      "text": "A $50 payment was still not credited and support asked for a three-day wait.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6aa7db044f28b5d92a87ff15",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aa7db044f28b5d92a87ff15",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-69e60d6e5b",
+      "companyId": "dataforseo",
+      "company": "DataForSEO",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-04-20",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Credit built up over time, no refunds.",
+      "titleI18n": [
+        "Credit built up over time, no refunds.",
+        "쌓인 크레딧은 환불 불가"
+      ],
+      "summary": [
+        "Long-term user was refused a partial refund of accumulated credit and pointed to the terms of service.",
+        "오래 쓴 사용자가 적립된 크레딧의 부분 환불을 요청했지만 약관을 이유로 거절당했다고 한다."
+      ],
+      "text": "Long-term user was refused a partial refund of accumulated credit and pointed to the terms of service.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/69e60d6e5bc630917a2d0a0f",
+      "listingUrl": "https://www.trustpilot.com/reviews/69e60d6e5bc630917a2d0a0f",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-691a0afed2",
+      "companyId": "dataforseo",
+      "company": "DataForSEO",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2025-11-16",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Warning",
+      "titleI18n": [
+        "Warning",
+        "경고"
+      ],
+      "summary": [
+        "Says business data files are incomplete and full of invalid registry numbers and addresses.",
+        "사업자 데이터 파일이 불완전하고 등록번호·주소가 틀린 경우가 많다고 지적한다."
+      ],
+      "text": "Says business data files are incomplete and full of invalid registry numbers and addresses.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/691a0afed260dbb8baf3a518",
+      "listingUrl": "https://www.trustpilot.com/reviews/691a0afed260dbb8baf3a518",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-67ae8aa5c8",
+      "companyId": "dataforseo",
+      "company": "DataForSEO",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2025-02-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Avoid DataForSEO",
+      "titleI18n": [
+        "Avoid DataForSEO",
+        "DataForSEO는 피하세요"
+      ],
+      "summary": [
+        "SERP screenshot service returned captures covered in pop-ups and overlays, and support only offered generic excuses.",
+        "SERP 스크린샷 서비스 결과가 팝업과 오버레이로 덮여 있었고 지원은 뻔한 변명만 했다고 주장한다."
+      ],
+      "text": "SERP screenshot service returned captures covered in pop-ups and overlays, and support only offered generic excuses.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/67ae8aa5c88d8b0025245d51",
+      "listingUrl": "https://www.trustpilot.com/reviews/67ae8aa5c88d8b0025245d51",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6b22b9cc2d",
+      "companyId": "rapidapi",
+      "company": "RapidAPI",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-16",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Inadequate/misleading terms and conditions",
+      "titleI18n": [
+        "Inadequate/misleading terms and conditions",
+        "불충분하고 오해를 부르는 약관"
+      ],
+      "summary": [
+        "Says the clause meant to protect subscribers from API creators' overcharges leaves refunds entirely at the creator's discretion.",
+        "과다 과금을 막아준다는 약관 조항이 실제로는 환불을 API 제공자 재량에 맡겨 사실상 보호가 안 된다고 주장한다."
+      ],
+      "text": "Says the clause meant to protect subscribers from API creators' overcharges leaves refunds entirely at the creator's discretion.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b22b9cc2d3d2197a4569155",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b22b9cc2d3d2197a4569155",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6b107c9532",
+      "companyId": "rapidapi",
+      "company": "RapidAPI",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-02",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Unreliable platform for API providers",
+      "titleI18n": [
+        "Unreliable platform for API providers",
+        "API 제공자에게 신뢰할 수 없는 플랫폼"
+      ],
+      "summary": [
+        "An API provider reports over $10,000 in losses from abuse and unapproved refunds, with a support case open for months.",
+        "API 제공자가 악용과 임의 환불로 1만 달러 넘는 손실을 입었고 지원 티켓이 몇 달째 열려 있다고 주장한다."
+      ],
+      "text": "An API provider reports over $10,000 in losses from abuse and unapproved refunds, with a support case open for months.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b107c9532eca6f2620b8327",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b107c9532eca6f2620b8327",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6b0f3c0c46",
+      "companyId": "rapidapi",
+      "company": "RapidAPI",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-01",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I paid for an API which didn't turn out…",
+      "titleI18n": [
+        "I paid for an API which didn't turn out…",
+        "광고대로 동작하지 않는 API에 결제했습니다"
+      ],
+      "summary": [
+        "Paid for an API whose live server was down, cancelled, and says the refund never came.",
+        "결제한 API 서버가 죽어 있어 취소했지만 환불을 전혀 받지 못했다고 주장한다."
+      ],
+      "text": "Paid for an API whose live server was down, cancelled, and says the refund never came.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b0f3c0c4622bc11a7dc315e",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b0f3c0c4622bc11a7dc315e",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6aea9979bc",
+      "companyId": "rapidapi",
+      "company": "RapidAPI",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-04",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "SCAM",
+      "titleI18n": [
+        "SCAM",
+        "사기"
+      ],
+      "summary": [
+        "Says a suspended subscription was still charged $10.99 and the account was locked so the card could not be removed.",
+        "중지된 구독에서 10.99달러가 결제됐고 카드 삭제도 못 하게 계정이 잠겼다고 주장한다."
+      ],
+      "text": "Says a suspended subscription was still charged $10.99 and the account was locked so the card could not be removed.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6aea9979bcb6ff4da809c64e",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aea9979bcb6ff4da809c64e",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6ae500258f",
+      "companyId": "rapidapi",
+      "company": "RapidAPI",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-30",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The support team is terrible.",
+      "titleI18n": [
+        "The support team is terrible.",
+        "지원팀이 형편없습니다"
+      ],
+      "summary": [
+        "Support takes very long to respond and a refund request went unresolved for more than 24 hours.",
+        "고객지원 응답이 매우 느리고 환불 요청이 24시간 넘게 해결되지 않았다고 불평한다."
+      ],
+      "text": "Support takes very long to respond and a refund request went unresolved for more than 24 hours.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6ae500258ffdcdb7f0c23d13",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ae500258ffdcdb7f0c23d13",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "tp-6ad2488886",
+      "companyId": "tavily",
+      "company": "Tavily",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-10-16",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "terrible customer support",
+      "titleI18n": [
+        "terrible customer support",
+        "형편없는 고객지원"
+      ],
+      "summary": [
+        "API does what it promises, but support refused to move a charge to a new card.",
+        "API 자체는 제 역할을 하지만 카드 변경을 위한 결제 취소·재결제 요청을 거부했다고 한다."
+      ],
+      "text": "API does what it promises, but support refused to move a charge to a new card.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6ad248888678cb4a19658205",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ad248888678cb4a19658205",
+      "collectedAt": "2026-12-22"
+    }
+  ],
+  "competitorRatings": [
+    {
+      "companyId": "openrouter",
+      "company": "OpenRouter",
+      "platform": "Trustpilot",
+      "rating": 1.6,
+      "reviewCount": 90,
+      "url": "https://www.trustpilot.com/review/openrouter.ai",
+      "collectedAt": "2026-12-22",
+      "notes": "TrustScore 1.6 (star display 1.5); 90 reviews, 67 in the last 12 months. Entity: openrouter.ai."
+    },
+    {
+      "companyId": "apify",
+      "company": "Apify",
+      "platform": "Trustpilot",
+      "rating": 4.8,
+      "reviewCount": 924,
+      "url": "https://www.trustpilot.com/review/apify.com",
+      "collectedAt": "2026-12-22",
+      "notes": "TrustScore 4.8 (star display 5); 924 reviews, 592 in the last 12 months."
+    },
+    {
+      "companyId": "tavily",
+      "company": "Tavily",
+      "platform": "Trustpilot",
+      "rating": 3.3,
+      "reviewCount": 1,
+      "url": "https://www.trustpilot.com/review/tavily.com",
+      "collectedAt": "2026-12-22",
+      "notes": "TrustScore 3.3; only 1 review exists (rated 2 stars)."
+    },
+    {
+      "companyId": "apollo",
+      "company": "Apollo.io",
+      "platform": "Trustpilot",
+      "rating": 3.2,
+      "reviewCount": 1446,
+      "url": "https://www.trustpilot.com/review/apollo.io",
+      "collectedAt": "2026-12-22",
+      "notes": "TrustScore 3.2 (star display 3); 1,446 reviews, 498 in the last 12 months."
+    },
+    {
+      "companyId": "peopledatalabs",
+      "company": "People Data Labs",
+      "platform": "Trustpilot",
+      "rating": 2.5,
+      "reviewCount": 5,
+      "url": "https://www.trustpilot.com/review/peopledatalabs.com",
+      "collectedAt": "2026-12-22",
+      "notes": "TrustScore 2.5; 5 reviews total, 4 displayed on page 1."
+    },
+    {
+      "companyId": "dataforseo",
+      "company": "DataForSEO",
+      "platform": "Trustpilot",
+      "rating": 4.5,
+      "reviewCount": 86,
+      "url": "https://www.trustpilot.com/review/dataforseo.com",
+      "collectedAt": "2026-12-22",
+      "notes": "TrustScore 4.5; 86 reviews, 71 in the last 12 months."
+    },
+    {
+      "companyId": "rapidapi",
+      "company": "RapidAPI",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "reviewCount": 182,
+      "url": "https://www.trustpilot.com/review/rapidapi.com",
+      "collectedAt": "2026-12-22",
+      "notes": "TrustScore 2.0 (star display 2); 182 reviews, 27 in the last 12 months."
+    },
+    {
+      "companyId": "serpapi",
+      "company": "SerpApi",
+      "platform": "Trustpilot",
+      "rating": 4.9,
+      "reviewCount": 111,
+      "url": "https://www.trustpilot.com/review/serpapi.com",
+      "collectedAt": "2026-12-22",
+      "notes": "TrustScore 4.9 (star display 5); 111 reviews, 24 in the last 12 months; all 20 reviews on page 1 are 5 stars."
+    }
+  ],
+  "competitorCoverage": {
+    "method": "Collected sample from public review pages; not representative of all reviews. Public rating independent of sample.",
+    "checkedAt": "2026-12-22",
+    "pages": [],
+    "counts": {
+      "openrouter": 5,
+      "apify": 5,
+      "apollo": 5,
+      "peopledatalabs": 3,
+      "dataforseo": 5,
+      "rapidapi": 5,
+      "tavily": 1
+    }
+  },
+  "brandLogos": {
+    "aisa": "/brand/agent-mochi.webp",
+    "openrouter": "",
+    "apify": "",
+    "tavily": "",
+    "apollo": "",
+    "peopledatalabs": "",
+    "dataforseo": "",
+    "rapidapi": "",
+    "serpapi": ""
+  },
+  "names": {
+    "aisa": "AIsa",
+    "openrouter": "OpenRouter",
+    "apify": "Apify",
+    "tavily": "Tavily",
+    "apollo": "Apollo.io",
+    "peopledatalabs": "People Data Labs",
+    "dataforseo": "DataForSEO",
+    "rapidapi": "RapidAPI",
+    "serpapi": "SerpApi"
+  },
+  "profiles": {
+    "aisa": {
+      "model": [
+        "AI agent data infrastructure / MCP data API",
+        "AI 에이전트 데이터 인프라 · MCP 데이터 API"
+      ],
+      "price": [
+        "From $0",
+        "시작가 $0"
+      ],
+      "priceUrl": "https://aisa.one/pricing",
+      "difference": [
+        "AIsa is a resource layer for AI agents: one MCP server and API key return company, people, keyword, ranking, AI-answer, marketplace and social data in a single schema where every value carries its source, billed per result.",
+        "AIsa는 AI 에이전트용 리소스 레이어로, MCP 서버와 API 키 하나로 기업·인물·키워드·랭킹·AI 답변·마켓플레이스·소셜 데이터를 출처 라벨이 붙은 단일 스키마로 돌려주고 결과당 과금하는 서비스입니다."
+      ]
+    }
+  },
+  "ownId": "aisa"
+}

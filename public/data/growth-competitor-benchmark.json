@@ -1,0 +1,139 @@
+{
+  "period": "2026-11",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "AIsa",
+      "domain": "aisa.one",
+      "visits": 99467,
+      "mom": 11.56,
+      "search": 22.6,
+      "direct": 41.7,
+      "source": "https://vaneform.com/e/aisa-one",
+      "period": "2026-11",
+      "group": "base",
+      "note": ""
+    },
+    {
+      "name": "SerpApi",
+      "domain": "serpapi.com",
+      "visits": 716920,
+      "mom": -19.07,
+      "search": 21.8,
+      "direct": 49.5,
+      "source": "https://vaneform.com/e/serpapi-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Search-engine results API (Google, Bing and more); the closest paid substitute for AIsa's SEO/rankings domain."
+    },
+    {
+      "name": "DataForSEO",
+      "domain": "dataforseo.com",
+      "visits": 488730,
+      "mom": -7.36,
+      "search": 22.8,
+      "direct": 53.4,
+      "source": "https://vaneform.com/e/dataforseo-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Pay-as-you-go SERP, keyword and Labs data APIs aimed at SEO tool builders."
+    },
+    {
+      "name": "Bright Data",
+      "domain": "brightdata.com",
+      "visits": 519540,
+      "mom": -35.28,
+      "search": 30.3,
+      "direct": 48,
+      "source": "https://vaneform.com/e/brightdata-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Web data infrastructure (SERP API, web unlocker, scrapers) sold as one credit balance; also markets itself for AI agents."
+    },
+    {
+      "name": "Apify",
+      "domain": "apify.com",
+      "visits": 4120000,
+      "mom": -0.63,
+      "search": 31.8,
+      "direct": 43.2,
+      "source": "https://vaneform.com/e/apify-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Marketplace of ready-to-run scrapers/actors for AI; the largest traffic footprint among these peers."
+    },
+    {
+      "name": "Firecrawl",
+      "domain": "firecrawl.dev",
+      "visits": 1990000,
+      "mom": 8.79,
+      "search": 28.4,
+      "direct": 36,
+      "source": "https://vaneform.com/e/firecrawl-dev",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Scrape/crawl/search API for AI agents; unusually high Generative-AI referral share (20.5%)."
+    },
+    {
+      "name": "Exa",
+      "domain": "exa.ai",
+      "visits": 1020000,
+      "mom": -4.14,
+      "search": 20.5,
+      "direct": 56.8,
+      "source": "https://vaneform.com/e/exa-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Search API for AI agents over real-time web data, priced per 1k requests."
+    },
+    {
+      "name": "Tavily",
+      "domain": "tavily.com",
+      "visits": 945710,
+      "mom": -4.47,
+      "search": 27.3,
+      "direct": 48.4,
+      "source": "https://vaneform.com/e/tavily-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Search API built for LLM agents; free 1,000 credits a month."
+    },
+    {
+      "name": "Composio",
+      "domain": "composio.dev",
+      "visits": 3410000,
+      "mom": 22.56,
+      "search": 35.2,
+      "direct": 44.9,
+      "source": "https://vaneform.com/e/composio-dev",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Tool-calling and MCP integration gateway for agents; Vaneform lists it as a same-niche peer of AIsa."
+    },
+    {
+      "name": "Parallel",
+      "domain": "parallel.ai",
+      "visits": 379770,
+      "mom": -7.2,
+      "search": 28.6,
+      "direct": 41.7,
+      "source": "https://vaneform.com/e/parallel-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Web research and search APIs for AI agents, pay as you go from $1 per 1k requests."
+    },
+    {
+      "name": "Crustdata",
+      "domain": "crustdata.com",
+      "visits": 94390,
+      "mom": -6.11,
+      "search": 29.1,
+      "direct": 46.1,
+      "source": "https://vaneform.com/e/crustdata-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Real-time B2B company and people data API for AI agents; closest overlap with AIsa's GTM (companies/people) domain."
+    }
+  ]
+}
