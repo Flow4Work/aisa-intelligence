@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22",
+  "checkedAt": "2026-12-23",
   "ratings": [
     {
       "companyId": "aisa",
@@ -38,5 +38,426 @@
       "collectedAt": "2026-12-22"
     }
   ],
-  "reviews": []
+  "reviews": [
+    {
+      "id": "x-txnsheng-20260512",
+      "topic": "value",
+      "url": "https://x.com/TxnSheng/status/2054353091978477804",
+      "rating": 4,
+      "titleI18n": [
+        "It only cost me $0.02 to perform 7 API calls",
+        "API 7번 호출에 0.02달러면 충분했다"
+      ],
+      "summary": [
+        "Elton Tay: 'If you are hesitating to try out Agent Wallet just because you don't want to spend money... It only cost me $0.02 to perform 7 API calls. $0.02 to participate and experience the agentic economy.'",
+        "Elton Tay: '돈 쓰기 싫어서 Agent Wallet을 망설인다면, API 7번 호출하는 데 0.02달러밖에 들지 않았다. 0.02달러로 에이전트 경제를 체험해 봤다.'"
+      ]
+    },
+    {
+      "id": "x-dragosroua-20261125",
+      "topic": "value",
+      "url": "https://x.com/dragosroua/status/2125668399669739815",
+      "rating": 4,
+      "titleI18n": [
+        "Fetched relevant Reddit threads in Grok in 4 minutes for $0.02",
+        "Grok에서 레딧 스레드 수집, 4분에 0.02달러"
+      ],
+      "summary": [
+        "Dragos Roua tested AIsa for finding a build-in-public audience: a Grok bot fetched the relevant Reddit threads, 'it took 4 minutes and 2 cents to find them all and it suggested 2 replies. Worth trying.'",
+        "Dragos Roua: 빌드 인 퍼블릭 독자를 찾는 데 AIsa를 테스트했다. Grok 봇이 관련 레딧 스레드를 찾아 '4분, 0.02달러로 전부 찾았고 답글 2개까지 제안했다. 써 볼 만하다.'"
+      ]
+    },
+    {
+      "id": "x-ashimanski-20261124",
+      "topic": "value",
+      "url": "https://x.com/a_shimanski/status/2125136102138724654",
+      "rating": 4,
+      "titleI18n": [
+        "Claude Code + AIsa found 6 real conversations for $0.099",
+        "Claude Code + AIsa로 실제 대화 6건 찾는 데 0.099달러"
+      ],
+      "summary": [
+        "Artyom Shimanski gave Claude Code one job with AIsa searching X and Reddit: 6 real conversations from the last 30 days, 6 replies and 5 DMs drafted, nothing sent without his review; 'whole run: $0.099'.",
+        "Artyom Shimanski: Claude Code에 AIsa로 X·레딧을 검색하게 했더니 최근 30일 실제 대화 6건, 답글 6개·DM 5개 초안이 나왔다. 검토 전에는 아무것도 보내지 않았고 '전체 실행 비용 0.099달러'."
+      ]
+    },
+    {
+      "id": "x-shub0414-20261118",
+      "topic": "value",
+      "url": "https://x.com/shub0414/status/2122970586637082707",
+      "rating": 4,
+      "titleI18n": [
+        "Used AIsa to find customer conversations for BookMyProfile",
+        "BookMyProfile 고객 대화를 AIsa로 찾아봤다"
+      ],
+      "summary": [
+        "Shub tried AIsa instead of manually searching X: it identified the strongest opportunities, analysed real conversations and their pain points, and drafted replies and DMs; found two opportunities on different sides of the marketplace.",
+        "Shub: X를 직접 뒤지는 대신 AIsa로 고객을 찾아봤다. 유망한 기회를 찾고 실제 대화와 불편을 분석해 답글·DM 초안을 만들었고, 마켓플레이스의 서로 다른 두 영역에서 기회 두 개를 발견했다."
+      ]
+    },
+    {
+      "id": "x-gengdaj-20260911",
+      "topic": "value",
+      "url": "https://x.com/gengdaJ/status/2098252168625332263",
+      "rating": 4,
+      "titleI18n": [
+        "One key covers official Similarweb, Ahrefs and Semrush APIs",
+        "키 하나로 공식 Similarweb·Ahrefs·Semrush API를 다 쓴다"
+      ],
+      "summary": [
+        "Chinese indie developer 逸尘 recommends AIsa for go-to-market work: one key includes official Similarweb, Ahrefs and Semrush API calls, works as skills in Codex or Claude Code, and social data covers YouTube, Instagram, X, Reddit and Pinterest.",
+        "중국 인디 개발자 逸尘: GTM 작업에 AIsa를 추천한다. 키 하나에 공식 Similarweb·Ahrefs·Semrush API 호출이 포함되고 Codex·Claude Code에서 스킬로 쓸 수 있으며, 유튜브·인스타그램·X·레딧·핀터레스트의 소셜 데이터도 모은다."
+      ]
+    },
+    {
+      "id": "x-yanhua-20260907",
+      "topic": "value",
+      "url": "https://x.com/yanhua1010/status/2096805261113700835",
+      "rating": 5,
+      "titleI18n": [
+        "One-page GTM report from Claude Code in 11 minutes",
+        "Claude Code로 11분 만에 GTM 보고서 한 장"
+      ],
+      "summary": [
+        "Yanhua (37K followers, 27.4K views) ran competitor research, SEO and social monitoring and creator discovery for a product in Claude Code with AIsa: '11 minutes' for a one-page GTM report. Comment replies put the run at about $5, mostly Similarweb API.",
+        "Yanhua(팔로워 3.7만, 조회 2.74만): Claude Code에 AIsa를 붙여 한 제품의 경쟁사 분석, SEO·소셜 모니터링, 크리에이터 탐색을 돌려 '11분' 만에 GTM 보고서 한 장을 받았다. 답글에 따르면 이 실행 비용은 Similarweb API가 대부분인 약 5달러."
+      ]
+    },
+    {
+      "id": "x-fuelgrowth-20261208",
+      "topic": "value",
+      "url": "https://x.com/Fuel_YourGrowth/status/2130342845663875530",
+      "rating": 4,
+      "titleI18n": [
+        "Picked LinkedIn creators for an influencer campaign with AIsa Creators in ChatGPT",
+        "ChatGPT의 AIsa Creators로 인플루언서 캠페인 크리에이터 선별"
+      ],
+      "summary": [
+        "Kevin Box used AIsa Creators in ChatGPT to compare LinkedIn creators by what they post about and who they reach, pick the best fit for his campaign and draft a pitch.",
+        "Kevin Box: ChatGPT에서 AIsa Creators를 써서 링크드인 크리에이터를 게시물 주제와 도달 범위로 비교하고, 캠페인에 맞는 사람을 고르고 제안서 초안까지 썼다."
+      ]
+    },
+    {
+      "id": "x-jacobyoung-20261209",
+      "topic": "value",
+      "url": "https://x.com/JacobyoungAI/status/2130688227988099240",
+      "rating": 4,
+      "titleI18n": [
+        "'Who else makes content like this?' turned into a similar-creator shortlist",
+        "'이런 콘텐츠를 만드는 사람이 또 누구지?' 물었더니 유사 크리에이터 목록"
+      ],
+      "summary": [
+        "Jacob Young gave AIsa Creators one creator profile and asked who else makes similar content; the shortlist showed what each creator posts, how closely their audience matches, and business e-mails to contact.",
+        "Jacob Young: AIsa Creators에 크리에이터 프로필 하나를 주고 비슷한 콘텐츠를 만드는 사람이 누구인지 물었다. 각자의 게시물, 오디언스 적합도, 연락할 업무용 이메일까지 담긴 목록을 받았다."
+      ]
+    },
+    {
+      "id": "yt-aiborder-20260719",
+      "topic": "value",
+      "url": "https://www.youtube.com/watch?v=xHlLznb254A",
+      "rating": 4,
+      "titleI18n": [
+        "I Turned Claude Code into a Real-Time AI Agent with AIsa",
+        "AIsa로 Claude Code를 실시간 AI 에이전트로 만든 영상"
+      ],
+      "summary": [
+        "AI BORDER (22.9K views): tests AIsa as one key for live data, APIs, models and skills — crypto prices, Twitter monitoring and real-world services — turning Claude Code from an isolated coding assistant into an agent that can call live tools.",
+        "AI BORDER(조회 2.29만): 하나의 키로 실시간 데이터·API·모델·스킬을 쓰는 AIsa를 시연한다. 암호화폐 시세, 트위터 모니터링, 실제 서비스 호출로 Claude Code가 고립된 코딩 도구에서 실시간 도구를 부르는 에이전트로 바뀌는 모습을 보여준다."
+      ]
+    },
+    {
+      "id": "yt-annie-20260927",
+      "topic": "onboarding",
+      "url": "https://www.youtube.com/watch?v=SjVzYRRsD4E",
+      "rating": 4,
+      "titleI18n": [
+        "Paste This Into Claude, Get 5,000+ APIs Instantly! (Aisa One review)",
+        "Claude에 붙여넣으면 5,000개 넘는 API가 생긴다 (AIsa One 리뷰)"
+      ],
+      "summary": [
+        "Its Annie (6.8K views): walks through connecting Claude to 5,000+ APIs through one MCP connection, how the setup works, and a few workflows and use cases. The pinned comment links the AIsa One signup.",
+        "Its Annie(조회 6,800): MCP 연결 하나로 Claude에 5,000개 넘는 API를 붙이는 방법과 설정 과정, 몇 가지 활용 사례를 보여준다. 고정 댓글에 AIsa One 가입 링크가 있다."
+      ]
+    },
+    {
+      "id": "yt-empreendedor-20260716",
+      "topic": "value",
+      "url": "https://www.youtube.com/watch?v=Qf3z7IjjyrQ",
+      "rating": 4,
+      "titleI18n": [
+        "Hermes Agent 100x Better: Connect 1,000+ APIs with 1 Key (AIsa)",
+        "Hermes 에이전트 100배 활용: 키 하나로 1,000개 넘는 API 연결 (AIsa)"
+      ],
+      "summary": [
+        "Empreendedor Serial (16.2K views, Portuguese): connects Hermes Agent to AIsa's 1,000+ APIs with a single key and shows the workflow. Comments mainly ask about cost, and one says 'the cost was not made clear.'",
+        "Empreendedor Serial(조회 1.62만, 포르투갈어): Hermes 에이전트를 AIsa의 1,000개 넘는 API에 키 하나로 연결해 시연한다. 댓글은 주로 비용을 묻고, 한 명은 '비용이 분명하지 않았다'고 말한다."
+      ]
+    },
+    {
+      "id": "blog-xmsumi-20260916",
+      "topic": "value",
+      "url": "https://www.xmsumi.com/detail/4152",
+      "rating": 4,
+      "titleI18n": [
+        "Hands-on: Claude Code + AIsa produced a 200-line report with sources on every number",
+        "직접 써보니: Claude Code + AIsa가 모든 숫자에 출처를 단 200줄 보고서를 만들었다"
+      ],
+      "summary": [
+        "Chinese blog 苏米客 ran three Claude Code tasks with AIsa (competitor research, SEO/GEO check, complaint mining): a 200-line report with sources on every number, 146 citations with original post links, and failed calls not billed; per-use billing beats a Similarweb subscription.",
+        "중국 블로그 苏米客: Claude Code로 경쟁사 리서치, SEO/GEO 점검, 불만 수집 세 가지 작업을 돌렸다. 모든 숫자에 출처가 붙은 200줄 보고서와 원문 링크가 있는 146건 인용을 받았고, 실패한 호출은 과금되지 않았다. 사용량 과금이 Similarweb 구독보다 낫다고 평가했다."
+      ]
+    },
+    {
+      "id": "weibo-ying-20260909",
+      "topic": "value",
+      "url": "https://www.sina.cn/news/detail/5341229799966204.html",
+      "rating": 4,
+      "titleI18n": [
+        "Same Codex model, with and without AIsa, produced very different reports",
+        "같은 Codex 모델도 AIsa를 붙이면 보고서가 크게 달라진다"
+      ],
+      "summary": [
+        "Weibo tech blogger AI产品阿颖 ran the same competitor research twice in Codex with GPT 5.6 Sol; without external data the agent relied on web search and missed traffic, SEO and X discussion numbers. After first use: 'I felt it was long overdue.'",
+        "웨이보 테크 블로거 AI产品阿颖: 같은 경쟁사 분석을 Codex·GPT 5.6 Sol로 AIsa 없이, 그리고 AIsa와 함께 두 번 해봤다. 외부 데이터 없이는 웹 검색에 기대어 트래픽·SEO·X 논의 수치를 못 잡는다고 전했다. 한 번 써보고 '진작 알았으면' 했다고 평가했다."
+      ]
+    },
+    {
+      "id": "blog-brasilvibe-20260916",
+      "topic": "value",
+      "url": "https://www.brasilvibecoding.com.br/artigo/review-completo-da-aisaone-vale-a-pena-o-gateway-de-apis-para-agentes-de-ia",
+      "rating": 4,
+      "titleI18n": [
+        "Review: deep market analysis for less than $0.08",
+        "리뷰: 0.08달러 미만으로 끝낸 시장 분석"
+      ],
+      "summary": [
+        "Brazil Vibe Coding review: integrated AIsa with Google Antigravity to build RadarViral AI — official Similarweb traffic, 30 days of Reddit discussions and DeepSeek R1 suggestions; the deep market analysis cost less than $0.08. Strengths: one key, official data, predictable shared balance.",
+        "Brasil Vibe Coding 리뷰: AIsa를 Google Antigravity에 붙여 RadarViral AI를 만들었다. 공식 Similarweb 트래픽, 30일치 레딧 논의, DeepSeek R1 제안을 뽑았고 이 시장 분석 비용은 0.08달러 미만이었다. 강점으로 키 하나, 공식 데이터, 예측 가능한 공용 잔액을 꼽았다."
+      ]
+    },
+    {
+      "id": "site-legitshow-20261207",
+      "topic": "reliability",
+      "url": "https://legit.show/s/aisa-one",
+      "rating": 4,
+      "titleI18n": [
+        "Production-readiness 89/100; security is the weakest frame at 45",
+        "프로덕션 준비도 89/100, 가장 약한 항목은 보안 45점"
+      ],
+      "summary": [
+        "Legit.Show deterministic 7-frame benchmark: 89/100 (performance 89, accessibility 97, security 45, privacy 100, reliability 100, standards 92, discoverability 100). Security frame: HSTS present but no Content-Security-Policy; cookies and scripts load with no consent prompt.",
+        "Legit.Show의 결정론적 7항목 벤치마크: 89/100(성능 89, 접근성 97, 보안 45, 프라이버시 100, 안정성 100, 표준 92, 검색 노출 100). 보안 항목은 HSTS는 있으나 Content-Security-Policy가 없고, 쿠키·스크립트가 동의 안내 없이 로드된다고 지적했다."
+      ]
+    },
+    {
+      "id": "site-slopscout-20261204",
+      "topic": "trust",
+      "url": "https://slopscoutai.com/t/aisaaisa",
+      "rating": 3,
+      "titleI18n": [
+        "Real and documented, but X workflows need setup; 2 of 3 claims held up",
+        "실제 제품이고 문서도 있지만 X 워크플로는 설정이 필요, 검증한 주장 3개 중 2개 통과"
+      ],
+      "summary": [
+        "Slop Scout: one key covers X search, posting and other data APIs, works with OpenClaw, Claude Code and Hermes, per-call billing with hard spend limits. Watch-outs: posting needs OAuth or a local relay, model calls need a paid balance, homepage and pricing describe fees differently, and AIsa does not own X data. 67% held up: 2 held up, 1 overstated, 1 no source.",
+        "Slop Scout: 키 하나로 X 검색·게시와 다른 데이터 API를 쓰고 OpenClaw·Claude Code·Hermes에서 작동하며, 호출당 과금과 지출 한도를 제공한다. 주의점은 게시에 OAuth나 로컬 릴레이가 필요하고, 모델 호출은 유료 잔액이 있어야 하며, 홈페이지와 가격 페이지의 수수료 설명이 다르고, X 데이터를 직접 소유하지 않는다는 것. 검증 가능한 주장 3개 중 2개 통과, 1개 과장(67%)."
+      ]
+    },
+    {
+      "id": "site-frontiernow-20260929",
+      "topic": "pricing",
+      "url": "https://frontiernow.dev/en/products/aisa",
+      "rating": 3,
+      "titleI18n": [
+        "Checked on Sep 29: 579 MCP data tools, median $0.012 per call",
+        "9월 29일 확인: MCP 데이터 도구 579개, 호출당 중위값 0.012달러"
+      ],
+      "summary": [
+        "Frontier Now checked the site on Sep 29: 22 models from 8 providers, an MCP endpoint exposing 579 data tools and a REST API sharing the same key, 982 live endpoints at a median $0.012 per call with hard spend limits. Catches: no free tier on the site, installer is macOS/Linux only (Windows via WSL), data requests route through AIsa's cloud, and '5,000+ APIs' is a combined figure while MCP tools number 579.",
+        "Frontier Now: 9월 29일 사이트를 확인했다. 8개 제공사의 모델 22개, 데이터 도구 579개를 노출하는 MCP 엔드포인트, 같은 키를 쓰는 REST API, 호출당 중위값 0.012달러인 982개 라이브 엔드포인트와 지출 한도를 정리했다. 무료 티어가 없고, 설치 스크립트는 macOS·리눅스 전용(윈도는 WSL)이며, 데이터 요청이 AIsa 클라우드를 거치고, '5,000개 API'는 합산 수치로 MCP 도구 수는 579개라고 짚었다."
+      ]
+    },
+    {
+      "id": "site-apiranking-20261108",
+      "topic": "pricing",
+      "url": "https://apiranking.com/p/aisa-one",
+      "rating": 2,
+      "titleI18n": [
+        "Listed as an AI API relay: price level 'high', $10 minimum top-up",
+        "AI API 중계소로 분류: '가격 높음', 최소 충전 10달러"
+      ],
+      "summary": [
+        "API Ranking (data updated Nov 8, 2026): lists AIsa as an AI API relay supporting Claude, GPT and Gemini with a 'high' price level, $10 minimum top-up and $1 signup credit, no image-generation models; stability and model-authenticity checks not run yet.",
+        "API Ranking(2026-11-08 갱신): AIsa를 Claude·GPT·Gemini를 지원하는 AI API 중계소로 소개한다. 가격 수준은 '높음', 최소 충전 10달러에 가입 크레딧 1달러, 이미지 생성 모델은 미지원. 안정성과 모델 진위 검사는 아직 하지 않았다."
+      ]
+    },
+    {
+      "id": "v2ex-1262005-jhy-20261204",
+      "topic": "value",
+      "url": "https://www.v2ex.com/t/1262005",
+      "rating": 2,
+      "titleI18n": [
+        "Tried it: the data sources still feel thin, found nothing useful",
+        "써보니 데이터 소스가 아직 부족하고 쓸 만한 정보가 안 나온다"
+      ],
+      "summary": [
+        "V2EX reply on the remote-work node (4 likes): 'Tried this product — the data sources still feel insufficient, I couldn't find anything useful.'",
+        "V2EX remote 노드 댓글(좋아요 4): '이 제품을 한번 써봤는데 지금 데이터 소스는 아직 부족한 느낌이고, 별로 유용한 정보를 찾지 못했다.'"
+      ]
+    },
+    {
+      "id": "v2ex-1262005-kaneliu-20261207",
+      "topic": "trust",
+      "url": "https://www.v2ex.com/t/1262005",
+      "rating": 1,
+      "titleI18n": [
+        "Analysis: the 250K agents claim vs a very early public footprint",
+        "분석: '25만 에이전트' 주장과 아직 초기인 공개 흔적의 간극"
+      ],
+      "summary": [
+        "V2EX member kaneliu10: Tranco rank #551,990 (OpenRouter #3,622), four npm packages ~3,134 downloads a month, GitHub org ~71 stars, and 0 external submissions among the last 100 issues/PRs in agent-skills. Says '6,390 APIs' is really 558 providers and ~6,490 routes, with TikHub and DataForSEO alone at 19.9%, and that registered agents are not paying developers.",
+        "V2EX 회원 kaneliu10: Tranco 순위 #551,990(OpenRouter #3,622), npm 공식 패키지 4개 합계 월 3,134회 다운로드, GitHub 조직 스타 약 71개, agent-skills 최근 100개 이슈·PR 중 외부 제출 0건. '6,390개 API'는 558개 제공사·약 6,490개 라우트이며 TikHub와 DataForSEO 둘만 19.9%를 차지한다고 지적했고, 등록된 에이전트 수가 유료 개발자 수는 아니라고 말한다."
+      ]
+    },
+    {
+      "id": "site-dablclub-20260601",
+      "topic": "trust",
+      "url": "https://www.dablclub.com/research/aisa",
+      "rating": 2,
+      "titleI18n": [
+        "Watch-tier review: deep catalog, but the front door is broken",
+        "평가 '워치' 단계: 카탈로그는 깊지만 대문이 고장 나 있음"
+      ],
+      "summary": [
+        "Dabl Club vendor deep-dive (as of June 2026): calls ~650 endpoints across 14 families and 41 packaged skills unusually deep for SEO/GTM and fintech agents, but flags that the flagship /models page rendered '0 models', that the '1000+ LLMs' and '5,000+ agents' claims are unverifiable, and that x402 payments are Private Beta. Recommendation: Watch-tier.",
+        "Dabl Club 벤더 심층 리뷰(2026년 6월 기준): 14개 계열 약 650개 엔드포인트와 패키지 스킬 41개를 SEO·GTM과 핀테크 에이전트에 이례적으로 깊다고 평가했다. 다만 대표 페이지인 /models가 '0개 모델'로 렌더링됐고, '1,000개 이상 LLM'과 '5,000개 이상 에이전트' 주장은 검증 불가이며 x402 결제는 비공개 베타라고 지적했다. 추천 등급은 '워치'."
+      ]
+    },
+    {
+      "id": "site-dexter-20260312",
+      "topic": "trust",
+      "url": "https://dexter.cash/research/aisa-x402-wash",
+      "rating": 1,
+      "titleI18n": [
+        "On-chain investigation: how AIsa's x402 dominance was inflated",
+        "온체인 조사: AIsa의 x402 지배력은 어떻게 부풀려졌나"
+      ],
+      "summary": [
+        "Dexter Research on-chain analysis: claims $0.01 USDC transfers were recycled between a supplier wallet and ghost wallets (about $3,050 loops), funded through 24 relayer addresses it matches to Polygon's facilitator documentation, and that the token and sweep contracts were destroyed on Mar 11, 2026. The report publishes the addresses and invites readers to verify on-chain.",
+        "Dexter Research의 온체인 분석: 공급 지갑과 유령 지갑 사이에서 0.01달러 USDC가 순환(약 3,050달러 반복)했고, 폴리곤 퍼실리테이터 문서와 일치한다고 주장한 릴레이 주소 24개에서 가스가 공급됐으며, 토큰과 스위프 계약은 2026년 3월 11일 파괴됐다고 주장한다. 주소를 공개하고 독자에게 직접 확인하라고 요청한다."
+      ]
+    },
+    {
+      "id": "site-surfai-20261116",
+      "topic": "trust",
+      "url": "https://asksurf.ai/pulse/en/aisa-agency-launch-pre-token-crowd",
+      "rating": 2,
+      "titleI18n": [
+        "Agency launch views came largely from a paid creator credit program",
+        "에이전시 출시 조회수는 대부분 크레딧 지급 크리에이터 프로그램에서 나왔다"
+      ],
+      "summary": [
+        "Surf AI: the AIsa Social for Agencies launch post reached ~168K views in under 8 hours from a 2,946-follower account, but the amplification is AIsa's own Creator Program — free credits for creators who post what they build — with like-to-view rates of 0.1–0.4% and near-identical wording across the cohort. Read the views as marketing reach, not agency demand.",
+        "Surf AI: AIsa Social for Agencies 출시 글이 팔로워 2,946명 계정에서 8시간 만에 약 16.8만 조회수를 기록했지만, 증폭은 AIsa 자체 Creator Program(만든 것을 게시하면 크레딧을 주는 프로그램)에서 나왔고 좋아요 비율은 0.1~0.4%, 게시 문구도 거의 동일했다. 조회수를 실제 에이전시 수요가 아닌 마케팅 도달로 봐야 한다고 분석했다."
+      ]
+    },
+    {
+      "id": "ytc-jackjohanson-20260801",
+      "topic": "trust",
+      "url": "https://www.youtube.com/watch?v=xHlLznb254A&lc=Ugz-A8l14kasvETZyv14AaABAg",
+      "rating": 3,
+      "titleI18n": [
+        "Twitter integration looks useful, but I would not let AI post without preview",
+        "트위터 연동은 유용해 보이지만 미리보기 없이 자동 게시는 안 된다"
+      ],
+      "summary": [
+        "Comment on AI BORDER's AIsa video: 'The Twitter integration looks useful but I would never let an AI post automatically without preview first.'",
+        "AI BORDER의 AIsa 영상 댓글: '트위터 연동은 쓸모 있어 보이지만, 미리보기 없이 AI가 자동으로 게시하게는 절대 두지 않겠다.'"
+      ]
+    },
+    {
+      "id": "ytc-mohsen-20260801",
+      "topic": "onboarding",
+      "url": "https://www.youtube.com/watch?v=xHlLznb254A&lc=UgytTwaIOWvLNHI2Q9B4AaABAg",
+      "rating": 2,
+      "titleI18n": [
+        "Still does not get how this differs from MCP",
+        "MCP와 뭐가 다른지 여전히 모르겠다"
+      ],
+      "summary": [
+        "Comment on AI BORDER's AIsa video: 'I still don't get how this is different from MCP. Isn't it solving the same problem?'",
+        "AI BORDER의 AIsa 영상 댓글: '이게 MCP랑 뭐가 다른지 여전히 모르겠다. 같은 문제를 푸는 거 아닌가?'"
+      ]
+    },
+    {
+      "id": "ytc-ricardo-20260801",
+      "topic": "pricing",
+      "url": "https://www.youtube.com/watch?v=Qf3z7IjjyrQ&lc=UgyREW4cVl_gO6l2KFl4AaABAg",
+      "rating": 2,
+      "titleI18n": [
+        "The cost was not made clear",
+        "비용이 명확하지 않다"
+      ],
+      "summary": [
+        "Comment on Empreendedor Serial's AIsa video (Portuguese): 'Não ficou claro, o custo.' ('The cost was not clear.')",
+        "Empreendedor Serial의 AIsa 영상 댓글(포르투갈어): 'Não ficou claro, o custo.' ('비용이 분명하지 않았습니다.')"
+      ]
+    },
+    {
+      "id": "xc-xiaozblog-20260910",
+      "topic": "onboarding",
+      "url": "https://www.24vids.com/video/%E5%BC%BA%E7%83%88%E6%8E%A8%E8%8D%90%E6%AF%8F%E4%B8%80%E4%B8%AA%E5%87%BA%E6%B5%B7%E5%B7%A5%E4%BD%9C%E8%80%85%E9%83%BD%E8%AF%95%E4%B8%80%E4%B8%8B%E8%BF%99%E4%B8%AA%E7%BB%99-agent-%E6%8F%90%E4%BE%9B%E6%95%B0%E6%8D%AE-api-%E7%9A%84%E5%B9%B3%E5%8F%B0%E4%BB%A5%E5%89%8D%E5%81%9A%E4%B8%80%E6%AC%A1-gtm-%E5%88%86%E6%9E%90%E8%A6%81%E8%87%AA%E5%B7%B1%E6%89%93%E5%BC%80-p-tw-2096805261113700835",
+      "rating": 3,
+      "titleI18n": [
+        "Not out of the box: SEO analysis needs some configuration",
+        "개봉 즉시 사용은 아님: SEO 분석은 설정이 조금 필요하다"
+      ],
+      "summary": [
+        "Reply to Yanhua's AIsa post on X: 'Thanks for the recommendation — using AIsa for SEO analysis needs some configuration, it is not out-of-the-box, though for technical people it is not a big deal.'",
+        "Yanhua의 AIsa 게시글에 달린 X 답글: '추천 감사합니다. AIsa를 SEO 분석에 쓰려면 설정이 좀 필요하고 개봉 즉시 되는 건 아니지만, 기술적인 사람에게는 큰 문제는 아닙니다.'"
+      ]
+    },
+    {
+      "id": "xc-withotober-20260910",
+      "topic": "pricing",
+      "url": "https://www.24vids.com/video/%E5%BC%BA%E7%83%88%E6%8E%A8%E8%8D%90%E6%AF%8F%E4%B8%80%E4%B8%AA%E5%87%BA%E6%B5%B7%E5%B7%A5%E4%BD%9C%E8%80%85%E9%83%BD%E8%AF%95%E4%B8%80%E4%B8%8B%E8%BF%99%E4%B8%AA%E7%BB%99-agent-%E6%8F%90%E4%BE%9B%E6%95%B0%E6%8D%AE-api-%E7%9A%84%E5%B9%B3%E5%8F%B0%E4%BB%A5%E5%89%8D%E5%81%9A%E4%B8%80%E6%AC%A1-gtm-%E5%88%86%E6%9E%90%E8%A6%81%E8%87%AA%E5%B7%B1%E6%89%93%E5%BC%80-p-tw-2096805261113700835",
+      "rating": 2,
+      "titleI18n": [
+        "'Too expensive — didn't dare ask more'",
+        "'너무 비싸서 더 묻지도 못하겠다'"
+      ],
+      "summary": [
+        "Reply to Yanhua's AIsa post on X: 'Too expensive — didn't dare ask more.' The author answered that the whole workflow cost about $5, mostly the Similarweb API.",
+        "Yanhua의 AIsa 게시글에 달린 X 답글: '너무 비싸서 더 묻지도 못하겠다.' 작성자는 이 워크플로 전체가 약 5달러(대부분 Similarweb API)였다고 답했다."
+      ]
+    },
+    {
+      "id": "xc-gkxspace-20260910",
+      "topic": "value",
+      "url": "https://www.24vids.com/video/%E5%BC%BA%E7%83%88%E6%8E%A8%E8%8D%90%E6%AF%8F%E4%B8%80%E4%B8%AA%E5%87%BA%E6%B5%B7%E5%B7%A5%E4%BD%9C%E8%80%85%E9%83%BD%E8%AF%95%E4%B8%80%E4%B8%8B%E8%BF%99%E4%B8%AA%E7%BB%99-agent-%E6%8F%90%E4%BE%9B%E6%95%B0%E6%8D%AE-api-%E7%9A%84%E5%B9%B3%E5%8F%B0%E4%BB%A5%E5%89%8D%E5%81%9A%E4%B8%80%E6%AC%A1-gtm-%E5%88%86%E6%9E%90%E8%A6%81%E8%87%AA%E5%B7%B1%E6%89%93%E5%BC%80-p-tw-2096805261113700835",
+      "rating": 4,
+      "titleI18n": [
+        "'Works well — I am using it now too'",
+        "'좋네요, 저도 지금 쓰고 있어요'"
+      ],
+      "summary": [
+        "Reply to Yanhua's AIsa post on X: 'Works well — I'm using this now too.'",
+        "Yanhua의 AIsa 게시글에 달린 X 답글: '좋네요, 저도 지금 이걸 쓰고 있어요.'"
+      ]
+    },
+    {
+      "id": "xc-aijasonyu-20260910",
+      "topic": "value",
+      "url": "https://www.24vids.com/video/%E5%BC%BA%E7%83%88%E6%8E%A8%E8%8D%90%E6%AF%8F%E4%B8%80%E4%B8%AA%E5%87%BA%E6%B5%B7%E5%B7%A5%E4%BD%9C%E8%80%85%E9%83%BD%E8%AF%95%E4%B8%80%E4%B8%8B%E8%BF%99%E4%B8%AA%E7%BB%99-agent-%E6%8F%90%E4%BE%9B%E6%95%B0%E6%8D%AE-api-%E7%9A%84%E5%B9%B3%E5%8F%B0%E4%BB%A5%E5%89%8D%E5%81%9A%E4%B8%80%E6%AC%A1-gtm-%E5%88%86%E6%9E%90%E8%A6%81%E8%87%AA%E5%B7%B1%E6%89%93%E5%BC%80-p-tw-2096805261113700835",
+      "rating": 4,
+      "titleI18n": [
+        "'The API coverage on this platform is really broad'",
+        "'이 플랫폼의 API는 정말 폭넓다'"
+      ],
+      "summary": [
+        "Reply to Yanhua's AIsa post on X: 'The API coverage on this platform is really broad.'",
+        "Yanhua의 AIsa 게시글에 달린 X 답글: '이 플랫폼의 API는 정말로 폭이 넓다.'"
+      ]
+    }
+  ]
 }
