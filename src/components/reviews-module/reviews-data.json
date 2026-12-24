@@ -1,31 +1,6 @@
 {
   "reviews": [
     {
-      "id": "x-txnsheng-20260512",
-      "companyId": "aisa",
-      "company": "AIsa",
-      "platform": "X",
-      "rating": 4,
-      "date": "2026-05-12",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "It only cost me $0.02 to perform 7 API calls",
-      "titleI18n": [
-        "It only cost me $0.02 to perform 7 API calls",
-        "API 7번 호출에 0.02달러면 충분했다"
-      ],
-      "summary": [
-        "Elton Tay: 'If you are hesitating to try out Agent Wallet just because you don't want to spend money... It only cost me $0.02 to perform 7 API calls. $0.02 to participate and experience the agentic economy.'",
-        "Elton Tay: '돈 쓰기 싫어서 Agent Wallet을 망설인다면, API 7번 호출하는 데 0.02달러밖에 들지 않았다. 0.02달러로 에이전트 경제를 체험해 봤다.'"
-      ],
-      "text": "Elton Tay: 'If you are hesitating to try out Agent Wallet just because you don't want to spend money... It only cost me $0.02 to perform 7 API calls. $0.02 to participate and experience the agentic economy.'",
-      "topic": "value",
-      "url": "https://x.com/TxnSheng/status/2054353091978477804",
-      "listingUrl": "https://x.com/TxnSheng/status/2054353091978477804",
-      "collectedAt": "2026-12-23"
-    },
-    {
       "id": "x-dragosroua-20261125",
       "companyId": "aisa",
       "company": "AIsa",
@@ -498,56 +473,6 @@
       "topic": "trust",
       "url": "https://www.v2ex.com/t/1262005",
       "listingUrl": "https://www.v2ex.com/t/1262005",
-      "collectedAt": "2026-12-23"
-    },
-    {
-      "id": "site-dablclub-20260601",
-      "companyId": "aisa",
-      "company": "AIsa",
-      "platform": "Dabl Club",
-      "rating": 2,
-      "date": "2026-06-01",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Watch-tier review: deep catalog, but the front door is broken",
-      "titleI18n": [
-        "Watch-tier review: deep catalog, but the front door is broken",
-        "평가 '워치' 단계: 카탈로그는 깊지만 대문이 고장 나 있음"
-      ],
-      "summary": [
-        "Dabl Club vendor deep-dive (as of June 2026): calls ~650 endpoints across 14 families and 41 packaged skills unusually deep for SEO/GTM and fintech agents, but flags that the flagship /models page rendered '0 models', that the '1000+ LLMs' and '5,000+ agents' claims are unverifiable, and that x402 payments are Private Beta. Recommendation: Watch-tier.",
-        "Dabl Club 벤더 심층 리뷰(2026년 6월 기준): 14개 계열 약 650개 엔드포인트와 패키지 스킬 41개를 SEO·GTM과 핀테크 에이전트에 이례적으로 깊다고 평가했다. 다만 대표 페이지인 /models가 '0개 모델'로 렌더링됐고, '1,000개 이상 LLM'과 '5,000개 이상 에이전트' 주장은 검증 불가이며 x402 결제는 비공개 베타라고 지적했다. 추천 등급은 '워치'."
-      ],
-      "text": "Dabl Club vendor deep-dive (as of June 2026): calls ~650 endpoints across 14 families and 41 packaged skills unusually deep for SEO/GTM and fintech agents, but flags that the flagship /models page rendered '0 models', that the '1000+ LLMs' and '5,000+ agents' claims are unverifiable, and that x402 payments are Private Beta. Recommendation: Watch-tier.",
-      "topic": "trust",
-      "url": "https://www.dablclub.com/research/aisa",
-      "listingUrl": "https://www.dablclub.com/research/aisa",
-      "collectedAt": "2026-12-23"
-    },
-    {
-      "id": "site-dexter-20260312",
-      "companyId": "aisa",
-      "company": "AIsa",
-      "platform": "Dexter Research",
-      "rating": 1,
-      "date": "2026-03-12",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "On-chain investigation: how AIsa's x402 dominance was inflated",
-      "titleI18n": [
-        "On-chain investigation: how AIsa's x402 dominance was inflated",
-        "온체인 조사: AIsa의 x402 지배력은 어떻게 부풀려졌나"
-      ],
-      "summary": [
-        "Dexter Research on-chain analysis: claims $0.01 USDC transfers were recycled between a supplier wallet and ghost wallets (about $3,050 loops), funded through 24 relayer addresses it matches to Polygon's facilitator documentation, and that the token and sweep contracts were destroyed on Mar 11, 2026. The report publishes the addresses and invites readers to verify on-chain.",
-        "Dexter Research의 온체인 분석: 공급 지갑과 유령 지갑 사이에서 0.01달러 USDC가 순환(약 3,050달러 반복)했고, 폴리곤 퍼실리테이터 문서와 일치한다고 주장한 릴레이 주소 24개에서 가스가 공급됐으며, 토큰과 스위프 계약은 2026년 3월 11일 파괴됐다고 주장한다. 주소를 공개하고 독자에게 직접 확인하라고 요청한다."
-      ],
-      "text": "Dexter Research on-chain analysis: claims $0.01 USDC transfers were recycled between a supplier wallet and ghost wallets (about $3,050 loops), funded through 24 relayer addresses it matches to Polygon's facilitator documentation, and that the token and sweep contracts were destroyed on Mar 11, 2026. The report publishes the addresses and invites readers to verify on-chain.",
-      "topic": "trust",
-      "url": "https://dexter.cash/research/aisa-x402-wash",
-      "listingUrl": "https://dexter.cash/research/aisa-x402-wash",
       "collectedAt": "2026-12-23"
     },
     {
@@ -1207,56 +1132,6 @@
       "collectedAt": "2026-12-22"
     },
     {
-      "id": "tp-663b4af552",
-      "companyId": "peopledatalabs",
-      "company": "People Data Labs",
-      "platform": "Trustpilot",
-      "rating": 1,
-      "date": "2024-05-08",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "This company steals and sells your personal data…",
-      "titleI18n": [
-        "This company steals and sells your personal data…",
-        "이 회사는 개인정보를 훔쳐서 팝니다…"
-      ],
-      "summary": [
-        "Poster accuses the company of collecting and selling personal data that then leaked online.",
-        "개인정보를 수집해 판매하고 그 데이터가 유출됐다고 비난한다."
-      ],
-      "text": "Poster accuses the company of collecting and selling personal data that then leaked online.",
-      "topic": "trust",
-      "url": "https://www.trustpilot.com/reviews/663b4af55251ba53daff3f6d",
-      "listingUrl": "https://www.trustpilot.com/reviews/663b4af55251ba53daff3f6d",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-65c5482a43",
-      "companyId": "peopledatalabs",
-      "company": "People Data Labs",
-      "platform": "Trustpilot",
-      "rating": 1,
-      "date": "2024-02-08",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "This is a scam",
-      "titleI18n": [
-        "This is a scam",
-        "사기입니다"
-      ],
-      "summary": [
-        "Says the company sends generic emails about opt-outs and provides no real support; reported to Spain's data protection authority.",
-        "옵트아웃 관련 형식적 이메일만 보내고 제대로 된 지원이 없다며 스페인 개인정보보호기관에 신고했다고 주장한다."
-      ],
-      "text": "Says the company sends generic emails about opt-outs and provides no real support; reported to Spain's data protection authority.",
-      "topic": "trust",
-      "url": "https://www.trustpilot.com/reviews/65c5482a435fa361d573aaa1",
-      "listingUrl": "https://www.trustpilot.com/reviews/65c5482a435fa361d573aaa1",
-      "collectedAt": "2026-12-22"
-    },
-    {
       "id": "tp-6b1f75320c",
       "companyId": "dataforseo",
       "company": "DataForSEO",
@@ -1304,81 +1179,6 @@
       "topic": "pricing",
       "url": "https://www.trustpilot.com/reviews/6aa7db044f28b5d92a87ff15",
       "listingUrl": "https://www.trustpilot.com/reviews/6aa7db044f28b5d92a87ff15",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-69e60d6e5b",
-      "companyId": "dataforseo",
-      "company": "DataForSEO",
-      "platform": "Trustpilot",
-      "rating": 1,
-      "date": "2026-04-20",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Credit built up over time, no refunds.",
-      "titleI18n": [
-        "Credit built up over time, no refunds.",
-        "쌓인 크레딧은 환불 불가"
-      ],
-      "summary": [
-        "Long-term user was refused a partial refund of accumulated credit and pointed to the terms of service.",
-        "오래 쓴 사용자가 적립된 크레딧의 부분 환불을 요청했지만 약관을 이유로 거절당했다고 한다."
-      ],
-      "text": "Long-term user was refused a partial refund of accumulated credit and pointed to the terms of service.",
-      "topic": "pricing",
-      "url": "https://www.trustpilot.com/reviews/69e60d6e5bc630917a2d0a0f",
-      "listingUrl": "https://www.trustpilot.com/reviews/69e60d6e5bc630917a2d0a0f",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-691a0afed2",
-      "companyId": "dataforseo",
-      "company": "DataForSEO",
-      "platform": "Trustpilot",
-      "rating": 1,
-      "date": "2025-11-16",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Warning",
-      "titleI18n": [
-        "Warning",
-        "경고"
-      ],
-      "summary": [
-        "Says business data files are incomplete and full of invalid registry numbers and addresses.",
-        "사업자 데이터 파일이 불완전하고 등록번호·주소가 틀린 경우가 많다고 지적한다."
-      ],
-      "text": "Says business data files are incomplete and full of invalid registry numbers and addresses.",
-      "topic": "reliability",
-      "url": "https://www.trustpilot.com/reviews/691a0afed260dbb8baf3a518",
-      "listingUrl": "https://www.trustpilot.com/reviews/691a0afed260dbb8baf3a518",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-67ae8aa5c8",
-      "companyId": "dataforseo",
-      "company": "DataForSEO",
-      "platform": "Trustpilot",
-      "rating": 1,
-      "date": "2025-02-14",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Avoid DataForSEO",
-      "titleI18n": [
-        "Avoid DataForSEO",
-        "DataForSEO는 피하세요"
-      ],
-      "summary": [
-        "SERP screenshot service returned captures covered in pop-ups and overlays, and support only offered generic excuses.",
-        "SERP 스크린샷 서비스 결과가 팝업과 오버레이로 덮여 있었고 지원은 뻔한 변명만 했다고 주장한다."
-      ],
-      "text": "SERP screenshot service returned captures covered in pop-ups and overlays, and support only offered generic excuses.",
-      "topic": "reliability",
-      "url": "https://www.trustpilot.com/reviews/67ae8aa5c88d8b0025245d51",
-      "listingUrl": "https://www.trustpilot.com/reviews/67ae8aa5c88d8b0025245d51",
       "collectedAt": "2026-12-22"
     },
     {
@@ -1622,8 +1422,8 @@
       "openrouter": 5,
       "apify": 5,
       "apollo": 5,
-      "peopledatalabs": 3,
-      "dataforseo": 5,
+      "peopledatalabs": 1,
+      "dataforseo": 2,
       "rapidapi": 5,
       "tavily": 1
     }

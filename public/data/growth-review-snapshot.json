@@ -40,20 +40,6 @@
   ],
   "reviews": [
     {
-      "id": "x-txnsheng-20260512",
-      "topic": "value",
-      "url": "https://x.com/TxnSheng/status/2054353091978477804",
-      "rating": 4,
-      "titleI18n": [
-        "It only cost me $0.02 to perform 7 API calls",
-        "API 7번 호출에 0.02달러면 충분했다"
-      ],
-      "summary": [
-        "Elton Tay: 'If you are hesitating to try out Agent Wallet just because you don't want to spend money... It only cost me $0.02 to perform 7 API calls. $0.02 to participate and experience the agentic economy.'",
-        "Elton Tay: '돈 쓰기 싫어서 Agent Wallet을 망설인다면, API 7번 호출하는 데 0.02달러밖에 들지 않았다. 0.02달러로 에이전트 경제를 체험해 봤다.'"
-      ]
-    },
-    {
       "id": "x-dragosroua-20261125",
       "topic": "value",
       "url": "https://x.com/dragosroua/status/2125668399669739815",
@@ -317,34 +303,6 @@
       "summary": [
         "V2EX member kaneliu10: Tranco rank #551,990 (OpenRouter #3,622), four npm packages ~3,134 downloads a month, GitHub org ~71 stars, and 0 external submissions among the last 100 issues/PRs in agent-skills. Says '6,390 APIs' is really 558 providers and ~6,490 routes, with TikHub and DataForSEO alone at 19.9%, and that registered agents are not paying developers.",
         "V2EX 회원 kaneliu10: Tranco 순위 #551,990(OpenRouter #3,622), npm 공식 패키지 4개 합계 월 3,134회 다운로드, GitHub 조직 스타 약 71개, agent-skills 최근 100개 이슈·PR 중 외부 제출 0건. '6,390개 API'는 558개 제공사·약 6,490개 라우트이며 TikHub와 DataForSEO 둘만 19.9%를 차지한다고 지적했고, 등록된 에이전트 수가 유료 개발자 수는 아니라고 말한다."
-      ]
-    },
-    {
-      "id": "site-dablclub-20260601",
-      "topic": "trust",
-      "url": "https://www.dablclub.com/research/aisa",
-      "rating": 2,
-      "titleI18n": [
-        "Watch-tier review: deep catalog, but the front door is broken",
-        "평가 '워치' 단계: 카탈로그는 깊지만 대문이 고장 나 있음"
-      ],
-      "summary": [
-        "Dabl Club vendor deep-dive (as of June 2026): calls ~650 endpoints across 14 families and 41 packaged skills unusually deep for SEO/GTM and fintech agents, but flags that the flagship /models page rendered '0 models', that the '1000+ LLMs' and '5,000+ agents' claims are unverifiable, and that x402 payments are Private Beta. Recommendation: Watch-tier.",
-        "Dabl Club 벤더 심층 리뷰(2026년 6월 기준): 14개 계열 약 650개 엔드포인트와 패키지 스킬 41개를 SEO·GTM과 핀테크 에이전트에 이례적으로 깊다고 평가했다. 다만 대표 페이지인 /models가 '0개 모델'로 렌더링됐고, '1,000개 이상 LLM'과 '5,000개 이상 에이전트' 주장은 검증 불가이며 x402 결제는 비공개 베타라고 지적했다. 추천 등급은 '워치'."
-      ]
-    },
-    {
-      "id": "site-dexter-20260312",
-      "topic": "trust",
-      "url": "https://dexter.cash/research/aisa-x402-wash",
-      "rating": 1,
-      "titleI18n": [
-        "On-chain investigation: how AIsa's x402 dominance was inflated",
-        "온체인 조사: AIsa의 x402 지배력은 어떻게 부풀려졌나"
-      ],
-      "summary": [
-        "Dexter Research on-chain analysis: claims $0.01 USDC transfers were recycled between a supplier wallet and ghost wallets (about $3,050 loops), funded through 24 relayer addresses it matches to Polygon's facilitator documentation, and that the token and sweep contracts were destroyed on Mar 11, 2026. The report publishes the addresses and invites readers to verify on-chain.",
-        "Dexter Research의 온체인 분석: 공급 지갑과 유령 지갑 사이에서 0.01달러 USDC가 순환(약 3,050달러 반복)했고, 폴리곤 퍼실리테이터 문서와 일치한다고 주장한 릴레이 주소 24개에서 가스가 공급됐으며, 토큰과 스위프 계약은 2026년 3월 11일 파괴됐다고 주장한다. 주소를 공개하고 독자에게 직접 확인하라고 요청한다."
       ]
     },
     {
